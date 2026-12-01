@@ -5763,12 +5763,6 @@
       ],
       "13": [
         {
-          "away": "Illes Balears Palma Futsal",
-          "date": "2026-12-12",
-          "home": "F.S. Picassent",
-          "venue": "Pabellon Mpal. de Picassent (POL)"
-        },
-        {
           "away": "Sant Joan Despí CFS Cumsa",
           "date": "2026-12-12",
           "home": "Club Deportivo Sporting la Nucía",
@@ -5779,6 +5773,12 @@
           "date": "2026-12-12",
           "home": "Hospitalet Bellsport F.S.",
           "venue": "P.M. De Bellvitge Sergio Manzano (POL)"
+        },
+        {
+          "away": "Illes Balears Palma Futsal",
+          "date": "2026-12-12T13:30:00",
+          "home": "F.S. Picassent",
+          "venue": "Pabellon Mpal. de Picassent (POL)"
         },
         {
           "away": "Les Corts EF \"A\"",
@@ -7243,11 +7243,6 @@
           "venue": "P.M. de Rena (POL)"
         },
         {
-          "away": "E.F.S. Ciudad de Torrejón -Redpiso Torrejón",
-          "date": "2026-12-12",
-          "home": "Club Unión Deportiva Loeches"
-        },
-        {
           "away": "Grupo López Bolaños F.S. \"A\"",
           "date": "2026-12-12",
           "home": "Serbis AD Alcorcón FS",
@@ -7260,31 +7255,31 @@
           "venue": "Polideportivo Municipal de Navahonda (PIS)"
         },
         {
-          "away": "Naturpellet San Cristóbal",
-          "date": "2026-12-12",
-          "home": "Unión Tres Cantos FS",
-          "venue": "Pab. Mun. de la Luz (POL)"
-        },
-        {
           "away": "CD Cobisa FS \"A\"",
           "date": "2026-12-12",
           "home": "CD Albacete FS",
           "venue": "Pabellón Municipal Cocheras -Lepanto (POL)"
         },
         {
-          "away": "Soliss A.D. Bargas",
-          "date": "2026-12-12",
-          "home": "El Alamo F.S.",
-          "venue": "Pabellón Municipal IES El Álamo (PIS)"
-        }
-      ],
-      "14": [
+          "away": "Naturpellet San Cristóbal",
+          "date": "2026-12-12T16:00:00",
+          "home": "Unión Tres Cantos FS",
+          "venue": "Pab. Mun. de la Luz (POL)"
+        },
         {
-          "away": "Entreparéntesis - Enertel FS Talavera",
-          "date": "2026-12-19",
+          "away": "Soliss A.D. Bargas",
+          "date": "2026-12-12T18:00:00",
           "home": "El Alamo F.S.",
           "venue": "Pabellón Municipal IES El Álamo (PIS)"
         },
+        {
+          "away": "E.F.S. Ciudad de Torrejón -Redpiso Torrejón",
+          "date": "2026-12-12T19:00:00",
+          "home": "Club Unión Deportiva Loeches",
+          "venue": "Pabellón Deportivo Municipal José Rodríguez (PIS)"
+        }
+      ],
+      "14": [
         {
           "away": "Colegio El Valle C.D.",
           "date": "2026-12-19",
@@ -7325,6 +7320,12 @@
           "date": "2026-12-19",
           "home": "Soliss A.D. Bargas",
           "venue": "P.M. El Balcón (POL)"
+        },
+        {
+          "away": "Entreparéntesis - Enertel FS Talavera",
+          "date": "2026-12-19T18:00:00",
+          "home": "El Alamo F.S.",
+          "venue": "Pabellón Municipal IES El Álamo (PIS)"
         }
       ],
       "15": [
@@ -10179,14 +10180,15 @@
       ],
       "13": [
         {
+          "away": "Jimbee Cartagena Futbol Sala",
+          "date": "2026-12-11T20:00:00",
+          "home": "Nawter Blanca FS",
+          "venue": "Pabellón Miguel Angel Cano Mellado (POL)"
+        },
+        {
           "away": "GH Distribución Moral FS",
           "date": "2026-12-12",
           "home": "Crevillent Futsal Starts \"A\""
-        },
-        {
-          "away": "Jimbee Cartagena Futbol Sala",
-          "date": "2026-12-12",
-          "home": "Nawter Blanca FS"
         },
         {
           "away": "Joasan Construcciones CFS Pinatar \"B\"",
@@ -10226,6 +10228,12 @@
       ],
       "14": [
         {
+          "away": "C.D. Bujalance F.S. Beconet",
+          "date": "2026-12-18T20:30:00",
+          "home": "Dos Hermanas F.S. C.D. \"A\"",
+          "venue": "Pabellón Municipal Francisco de Dios Jiménez (POL)"
+        },
+        {
           "away": "FLEXLIVING JUMILLA FS",
           "date": "2026-12-19",
           "home": "Sima Granada FS",
@@ -10251,12 +10259,6 @@
           "away": "C.D. Sporting FS Almería Biocampojoyma",
           "date": "2026-12-19",
           "home": "Cdb Salvatierra FS Construcciones Vianri"
-        },
-        {
-          "away": "C.D. Bujalance F.S. Beconet",
-          "date": "2026-12-19",
-          "home": "Dos Hermanas F.S. C.D. \"A\"",
-          "venue": "Pabellón Municipal Francisco de Dios Jiménez (POL)"
         },
         {
           "away": "Crevillent Futsal Starts \"A\"",
@@ -17385,6 +17387,12 @@
       ],
       "13": [
         {
+          "away": "Avanza Jaén Paraíso Interior",
+          "date": "2026-12-11T20:00:00",
+          "home": "Family Cash Alzira F.S.",
+          "venue": "Palau D?Esports de Alzira (T)"
+        },
+        {
           "away": "ElPozo Ciudad de Murcia",
           "date": "2026-12-11T20:30:00",
           "home": "C.D. Melistar",
@@ -17394,12 +17402,6 @@
           "away": "Ribera Navarra FS",
           "date": "2026-12-12",
           "home": "Xerez Toyota Nimauto"
-        },
-        {
-          "away": "Avanza Jaén Paraíso Interior",
-          "date": "2026-12-12T18:30:00",
-          "home": "Family Cash Alzira F.S.",
-          "venue": "Palau D?Esports de Alzira (T)"
         },
         {
           "away": "Barça Atlètic",
@@ -17455,7 +17457,7 @@
           "away": "Gasifred Atlético Ibiza",
           "date": "2026-12-19T17:00:00",
           "home": "Avanza Jaén Paraíso Interior",
-          "venue": "Pabellon La Salobreja (POL)"
+          "venue": "P.D. Olivo Arena (T)"
         },
         {
           "away": "C.D. Leganés F.S.",
@@ -18661,18 +18663,18 @@
   },
   "_comment": "Cache persistente del calendario auto-generada por scrapers.calendar_cache. NO editar a mano. Las claves planas son actaUrls por partido; la seccion _calendars guarda las jornadas enteras tal y como las devolvio la PNFG. Cada run fusiona lo fresco con esta cache para que un rate-limit no borre datos que ya teniamos. Si una entrada deja de ser valida, borrala y la proxima ejecucion la volvera a resolver. Las claves llevan dentro el codigo de competicion, que cambia cada temporada, asi que las entradas de temporadas pasadas quedan inertes (no se podan solas).",
   "_fetched": {
-    "33836159|33892849": "2026-12-01T02:21:43+00:00",
-    "33836159|33892850": "2026-12-01T02:21:49+00:00",
-    "33836163|33836164": "2026-12-01T02:37:24+00:00",
-    "33836163|33836165": "2026-12-01T02:37:35+00:00",
-    "33836163|33836166": "2026-12-01T02:37:47+00:00",
-    "33836163|33836167": "2026-12-01T02:52:58+00:00",
-    "33836163|33836168": "2026-12-01T02:53:21+00:00",
-    "33836163|33836169": "2026-12-01T02:53:10+00:00",
+    "33836159|33892849": "2026-12-01T22:45:31+00:00",
+    "33836159|33892850": "2026-12-01T22:45:37+00:00",
+    "33836163|33836164": "2026-12-01T23:01:11+00:00",
+    "33836163|33836165": "2026-12-01T23:01:22+00:00",
+    "33836163|33836166": "2026-12-01T23:01:33+00:00",
+    "33836163|33836167": "2026-12-01T23:16:44+00:00",
+    "33836163|33836168": "2026-12-01T23:17:06+00:00",
+    "33836163|33836169": "2026-12-01T23:16:55+00:00",
     "33836179|33836180": "2026-11-29T13:29:17+00:00",
     "33836181|33836182": "2026-11-29T22:43:35+00:00",
     "33836181|33836183": "2026-11-29T22:43:47+00:00",
     "33836181|33836184": "2026-11-29T22:58:58+00:00",
-    "33918407|33918408": "2026-12-01T02:37:00+00:00"
+    "33918407|33918408": "2026-12-01T23:00:48+00:00"
   }
 }
