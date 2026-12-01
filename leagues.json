@@ -1,6 +1,6 @@
 {
   "version": "2026-2027",
-  "lastUpdated": "2026-12-01T02:55:29+00:00",
+  "lastUpdated": "2026-12-01T23:19:14+00:00",
   "warnings": [
     "rfef: data/rfef-fallback.json es de '2025-2026' y se pidió '2026-2027': se ignora (no se rellenan divisiones con equipos de otra temporada)",
     "rfef: la PNFG cortó a mitad de run y no se le pidió nada más; lo que falta sale de la caché y del JSON anterior, y lo pide el run siguiente",
@@ -2571,6 +2571,12 @@
               "jornada": 13,
               "matches": [
                 {
+                  "home": "Family Cash Alzira F.S.",
+                  "away": "Avanza Jaén Paraíso Interior",
+                  "date": "2026-12-11T20:00:00",
+                  "venue": "Palau D?Esports de Alzira (T)"
+                },
+                {
                   "home": "C.D. Melistar",
                   "away": "ElPozo Ciudad de Murcia",
                   "date": "2026-12-11T20:30:00",
@@ -2580,12 +2586,6 @@
                   "home": "Xerez Toyota Nimauto",
                   "away": "Ribera Navarra FS",
                   "date": "2026-12-12"
-                },
-                {
-                  "home": "Family Cash Alzira F.S.",
-                  "away": "Avanza Jaén Paraíso Interior",
-                  "date": "2026-12-12T18:30:00",
-                  "venue": "Palau D?Esports de Alzira (T)"
                 },
                 {
                   "home": "Entrerrios Automatización",
@@ -2645,7 +2645,7 @@
                   "home": "Avanza Jaén Paraíso Interior",
                   "away": "Gasifred Atlético Ibiza",
                   "date": "2026-12-19T17:00:00",
-                  "venue": "Pabellon La Salobreja (POL)"
+                  "venue": "P.D. Olivo Arena (T)"
                 },
                 {
                   "home": "Barça Atlètic",
@@ -7900,12 +7900,6 @@
                   "jornada": 13,
                   "matches": [
                     {
-                      "home": "F.S. Picassent",
-                      "away": "Illes Balears Palma Futsal",
-                      "date": "2026-12-12",
-                      "venue": "Pabellon Mpal. de Picassent (POL)"
-                    },
-                    {
                       "home": "Club Deportivo Sporting la Nucía",
                       "away": "Sant Joan Despí CFS Cumsa",
                       "date": "2026-12-12",
@@ -7916,6 +7910,12 @@
                       "away": "A.E. Llevant De Manacor Futsal \"A\"",
                       "date": "2026-12-12",
                       "venue": "P.M. De Bellvitge Sergio Manzano (POL)"
+                    },
+                    {
+                      "home": "F.S. Picassent",
+                      "away": "Illes Balears Palma Futsal",
+                      "date": "2026-12-12T13:30:00",
+                      "venue": "Pabellon Mpal. de Picassent (POL)"
                     },
                     {
                       "home": "Nunsys El Pilar",
@@ -9681,11 +9681,6 @@
                       "venue": "P.M. de Rena (POL)"
                     },
                     {
-                      "home": "Club Unión Deportiva Loeches",
-                      "away": "E.F.S. Ciudad de Torrejón -Redpiso Torrejón",
-                      "date": "2026-12-12"
-                    },
-                    {
                       "home": "Serbis AD Alcorcón FS",
                       "away": "Grupo López Bolaños F.S. \"A\"",
                       "date": "2026-12-12",
@@ -9698,22 +9693,28 @@
                       "venue": "Polideportivo Municipal de Navahonda (PIS)"
                     },
                     {
-                      "home": "Unión Tres Cantos FS",
-                      "away": "Naturpellet San Cristóbal",
-                      "date": "2026-12-12",
-                      "venue": "Pab. Mun. de la Luz (POL)"
-                    },
-                    {
                       "home": "CD Albacete FS",
                       "away": "CD Cobisa FS \"A\"",
                       "date": "2026-12-12",
                       "venue": "Pabellón Municipal Cocheras -Lepanto (POL)"
                     },
                     {
+                      "home": "Unión Tres Cantos FS",
+                      "away": "Naturpellet San Cristóbal",
+                      "date": "2026-12-12T16:00:00",
+                      "venue": "Pab. Mun. de la Luz (POL)"
+                    },
+                    {
                       "home": "El Alamo F.S.",
                       "away": "Soliss A.D. Bargas",
-                      "date": "2026-12-12",
+                      "date": "2026-12-12T18:00:00",
                       "venue": "Pabellón Municipal IES El Álamo (PIS)"
+                    },
+                    {
+                      "home": "Club Unión Deportiva Loeches",
+                      "away": "E.F.S. Ciudad de Torrejón -Redpiso Torrejón",
+                      "date": "2026-12-12T19:00:00",
+                      "venue": "Pabellón Deportivo Municipal José Rodríguez (PIS)"
                     }
                   ],
                   "date": "2026-12-12"
@@ -9721,12 +9722,6 @@
                 {
                   "jornada": 14,
                   "matches": [
-                    {
-                      "home": "El Alamo F.S.",
-                      "away": "Entreparéntesis - Enertel FS Talavera",
-                      "date": "2026-12-19",
-                      "venue": "Pabellón Municipal IES El Álamo (PIS)"
-                    },
                     {
                       "home": "Inter JP Financial F.S.",
                       "away": "Colegio El Valle C.D.",
@@ -9767,6 +9762,12 @@
                       "away": "CD Albacete FS",
                       "date": "2026-12-19",
                       "venue": "P.M. El Balcón (POL)"
+                    },
+                    {
+                      "home": "El Alamo F.S.",
+                      "away": "Entreparéntesis - Enertel FS Talavera",
+                      "date": "2026-12-19T18:00:00",
+                      "venue": "Pabellón Municipal IES El Álamo (PIS)"
                     }
                   ],
                   "date": "2026-12-19"
@@ -11441,13 +11442,14 @@
                   "jornada": 13,
                   "matches": [
                     {
-                      "home": "Crevillent Futsal Starts \"A\"",
-                      "away": "GH Distribución Moral FS",
-                      "date": "2026-12-12"
-                    },
-                    {
                       "home": "Nawter Blanca FS",
                       "away": "Jimbee Cartagena Futbol Sala",
+                      "date": "2026-12-11T20:00:00",
+                      "venue": "Pabellón Miguel Angel Cano Mellado (POL)"
+                    },
+                    {
+                      "home": "Crevillent Futsal Starts \"A\"",
+                      "away": "GH Distribución Moral FS",
                       "date": "2026-12-12"
                     },
                     {
@@ -11492,6 +11494,12 @@
                   "jornada": 14,
                   "matches": [
                     {
+                      "home": "Dos Hermanas F.S. C.D. \"A\"",
+                      "away": "C.D. Bujalance F.S. Beconet",
+                      "date": "2026-12-18T20:30:00",
+                      "venue": "Pabellón Municipal Francisco de Dios Jiménez (POL)"
+                    },
+                    {
                       "home": "Sima Granada FS",
                       "away": "FLEXLIVING JUMILLA FS",
                       "date": "2026-12-19",
@@ -11517,12 +11525,6 @@
                       "home": "Cdb Salvatierra FS Construcciones Vianri",
                       "away": "C.D. Sporting FS Almería Biocampojoyma",
                       "date": "2026-12-19"
-                    },
-                    {
-                      "home": "Dos Hermanas F.S. C.D. \"A\"",
-                      "away": "C.D. Bujalance F.S. Beconet",
-                      "date": "2026-12-19",
-                      "venue": "Pabellón Municipal Francisco de Dios Jiménez (POL)"
                     },
                     {
                       "home": "Imperio Los Rosales",
