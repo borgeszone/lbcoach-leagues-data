@@ -2763,16 +2763,22 @@
       ],
       "12": [
         {
-          "away": "Stellae Leis Pontevedra F.S.",
-          "date": "2026-12-05",
-          "home": "ADC Lugo Sala",
-          "venue": "Pabellón Municipal de Lugo (POL)"
+          "away": "Sibuscascoche Ribeira Fútbol Sala",
+          "date": "2026-12-04T21:00:00",
+          "home": "Grupo FORMA-T Vilalba F.S.",
+          "venue": "Municipal de Vilalba (HN)"
         },
         {
           "away": "Racing de Mieres",
           "date": "2026-12-05T16:00:00",
           "home": "CD Albense FS",
           "venue": "P.M. Alba de Tormes (POL)"
+        },
+        {
+          "away": "Stellae Leis Pontevedra F.S.",
+          "date": "2026-12-05T17:30:00",
+          "home": "ADC Lugo Sala",
+          "venue": "Pabellón Municipal de Lugo (POL)"
         },
         {
           "away": "S.D. Xove F.S.",
@@ -2797,12 +2803,6 @@
           "date": "2026-12-05T18:30:00",
           "home": "5 Coruña F.S.",
           "venue": "P.M. Novo Mesoiro (POL)"
-        },
-        {
-          "away": "Sibuscascoche Ribeira Fútbol Sala",
-          "date": "2026-12-05T21:00:00",
-          "home": "Grupo FORMA-T Vilalba F.S.",
-          "venue": "Municipal de Vilalba (HN)"
         },
         {
           "away": "Caja Rural Atlético Benavente FS",
@@ -4311,12 +4311,6 @@
           "venue": "Pol. Valle de Esteribar (Zubiri) (T)"
         },
         {
-          "away": "Mondrate C.D.",
-          "date": "2026-12-12",
-          "home": "Otxartabe C.D.",
-          "venue": "Polid. Txurdinaga (T)"
-        },
-        {
           "away": "Pinseque A.D.",
           "date": "2026-12-12",
           "home": "Vulcanizados Ruiz Tafa FS",
@@ -4333,6 +4327,12 @@
           "date": "2026-12-12T19:00:00",
           "home": "C.D. Juventud del Círculo Católico",
           "venue": "Polideportivo Círculo Católico (PIS)"
+        },
+        {
+          "away": "Mondrate C.D.",
+          "date": "2026-12-12T20:00:00",
+          "home": "Otxartabe C.D.",
+          "venue": "Polid. Txurdinaga (T)"
         }
       ],
       "14": [
@@ -5732,7 +5732,7 @@
         },
         {
           "away": "F.S. Picassent",
-          "date": "2026-12-05T18:00:00",
+          "date": "2026-12-05T17:00:00",
           "home": "Ye Faky F.S.",
           "venue": "Pabellon Mpal. de Cocentaina (POL)"
         },
@@ -5775,12 +5775,6 @@
           "venue": "Pavelló Municipal Camilo Cano (T)"
         },
         {
-          "away": "Catgas Energía Santa Coloma",
-          "date": "2026-12-12",
-          "home": "C.F.S. Futsal IBI - Juypal Hogar",
-          "venue": "Pabellon Rubén Plaza (POL)"
-        },
-        {
           "away": "A.E. Llevant De Manacor Futsal \"A\"",
           "date": "2026-12-12",
           "home": "Hospitalet Bellsport F.S.",
@@ -5791,6 +5785,12 @@
           "date": "2026-12-12T16:00:00",
           "home": "Nunsys El Pilar",
           "venue": "Pabellón Colegio El Pilar (PIS)"
+        },
+        {
+          "away": "Catgas Energía Santa Coloma",
+          "date": "2026-12-12T17:00:00",
+          "home": "C.F.S. Futsal IBI - Juypal Hogar",
+          "venue": "Pabellon Rubén Plaza (POL)"
         },
         {
           "away": "Ye Faky F.S.",
@@ -10072,7 +10072,7 @@
         },
         {
           "away": "Melilla Ciudad del Deporte Nueva Era",
-          "date": "2026-12-08",
+          "date": "2026-12-08T19:00:00",
           "home": "Oleoinnova Mengibar FS",
           "venue": "P.M. Sebastián Moya Lorca (POL)"
         }
@@ -10129,11 +10129,6 @@
       ],
       "12": [
         {
-          "away": "C.D. Bujalance F.S. Beconet",
-          "date": "2026-12-05",
-          "home": "Cdb Salvatierra FS Construcciones Vianri"
-        },
-        {
           "away": "Nawter Blanca FS",
           "date": "2026-12-05T12:00:00",
           "home": "Imperio Los Rosales",
@@ -10150,6 +10145,12 @@
           "date": "2026-12-05T18:30:00",
           "home": "Oleoinnova Mengibar FS",
           "venue": "P.M. Sebastián Moya Lorca (POL)"
+        },
+        {
+          "away": "C.D. Bujalance F.S. Beconet",
+          "date": "2026-12-05T18:30:00",
+          "home": "Cdb Salvatierra FS Construcciones Vianri",
+          "venue": "Pabellón Municipal Calzada de Calatrava (PIS)"
         },
         {
           "away": "Crevillent Futsal Starts \"A\"",
@@ -11359,7 +11360,7 @@
         },
         {
           "away": "C.D. Malacitano Futsal",
-          "date": "2026-12-08",
+          "date": "2026-12-08T19:00:00",
           "home": "FLEXLIVING JUMILLA FS",
           "venue": "P.M. Carlos García (POL)"
         }
@@ -17487,12 +17488,6 @@
           "home": "Ribera Navarra FS"
         },
         {
-          "away": "MRB FS Mostoles",
-          "date": "2027-01-09",
-          "home": "Xerez Toyota Nimauto",
-          "venue": "Pab.Jose Mª Ruiz Mateos (HA)"
-        },
-        {
           "away": "Avanza Jaén Paraíso Interior",
           "date": "2027-01-09T16:30:00",
           "home": "C.D. Melistar",
@@ -17515,6 +17510,12 @@
           "date": "2027-01-09T18:30:00",
           "home": "Entrerrios Automatización",
           "venue": "C.D.M. La Granja (T)"
+        },
+        {
+          "away": "MRB FS Mostoles",
+          "date": "2027-01-09T18:30:00",
+          "home": "Xerez Toyota Nimauto",
+          "venue": "Pab.Jose Mª Ruiz Mateos (HA)"
         },
         {
           "away": "REYCO Burela FS",
@@ -18660,18 +18661,18 @@
   },
   "_comment": "Cache persistente del calendario auto-generada por scrapers.calendar_cache. NO editar a mano. Las claves planas son actaUrls por partido; la seccion _calendars guarda las jornadas enteras tal y como las devolvio la PNFG. Cada run fusiona lo fresco con esta cache para que un rate-limit no borre datos que ya teniamos. Si una entrada deja de ser valida, borrala y la proxima ejecucion la volvera a resolver. Las claves llevan dentro el codigo de competicion, que cambia cada temporada, asi que las entradas de temporadas pasadas quedan inertes (no se podan solas).",
   "_fetched": {
-    "33836159|33892849": "2026-11-29T22:59:15+00:00",
-    "33836159|33892850": "2026-11-29T22:59:21+00:00",
-    "33836163|33836164": "2026-11-29T13:45:24+00:00",
-    "33836163|33836165": "2026-11-29T13:45:36+00:00",
-    "33836163|33836166": "2026-11-29T13:45:53+00:00",
-    "33836163|33836167": "2026-11-29T13:46:10+00:00",
-    "33836163|33836168": "2026-11-29T14:01:35+00:00",
-    "33836163|33836169": "2026-11-29T14:01:23+00:00",
+    "33836159|33892849": "2026-12-01T02:21:43+00:00",
+    "33836159|33892850": "2026-12-01T02:21:49+00:00",
+    "33836163|33836164": "2026-12-01T02:37:24+00:00",
+    "33836163|33836165": "2026-12-01T02:37:35+00:00",
+    "33836163|33836166": "2026-12-01T02:37:47+00:00",
+    "33836163|33836167": "2026-12-01T02:52:58+00:00",
+    "33836163|33836168": "2026-12-01T02:53:21+00:00",
+    "33836163|33836169": "2026-12-01T02:53:10+00:00",
     "33836179|33836180": "2026-11-29T13:29:17+00:00",
     "33836181|33836182": "2026-11-29T22:43:35+00:00",
     "33836181|33836183": "2026-11-29T22:43:47+00:00",
     "33836181|33836184": "2026-11-29T22:58:58+00:00",
-    "33918407|33918408": "2026-11-29T22:59:32+00:00"
+    "33918407|33918408": "2026-12-01T02:37:00+00:00"
   }
 }
