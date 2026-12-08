@@ -8823,13 +8823,13 @@
           "away": "C.D. Tenerife Iberia Toscal",
           "date": "2026-12-12T15:00:00",
           "home": "C.D. Cisneros Alter",
-          "venue": "Pab. Islas Canarias (POL)"
+          "venue": "Pab. Pablo Abril (POL)"
         },
         {
           "away": "Malta 97",
           "date": "2026-12-12T16:00:00",
           "home": "C.D. Chinguaro \"A\"",
-          "venue": "Pabellón Municipal de Tasagaya (POL)"
+          "venue": "Polideportivo de El Medano (PIS)"
         },
         {
           "away": "Gran Canaria FS",
@@ -11672,11 +11672,6 @@
       ],
       "12": [
         {
-          "away": "Rodiles F.S. \"A\"",
-          "date": "2026-12-12",
-          "home": "Ceuta Agrupación Deportiva"
-        },
-        {
           "away": "F.S.F. Castro Bloques Cando",
           "date": "2026-12-12T11:00:00",
           "home": "Ourense Ontime",
@@ -11717,6 +11712,12 @@
           "date": "2026-12-12T18:30:00",
           "home": "MRB Móstoles FSF",
           "venue": "Pabellón Eva Manguan (POL)"
+        },
+        {
+          "away": "Rodiles F.S. \"A\"",
+          "date": "2026-12-16T19:30:00",
+          "home": "Ceuta Agrupación Deportiva",
+          "venue": "P.M. Guillermo Molina Ríos (POL)"
         }
       ],
       "13": [
@@ -11827,7 +11828,7 @@
           "away": "STV Roldán F.S",
           "date": "2027-01-09T11:00:00",
           "home": "Atlético Navalcarnero",
-          "venue": "P.M. La Estación (POL)"
+          "venue": "P.M. Ventas de Retamosa (PIS)"
         },
         {
           "away": "Wanapix Aldelis InterSala 10 Zaragoza",
@@ -13214,11 +13215,6 @@
           "venue": "Pab. Guillermo Cortés (POL)"
         },
         {
-          "away": "REYCO Burela FS",
-          "date": "2026-12-19",
-          "home": "At. Arnoia"
-        },
-        {
           "away": "C.D. Segosala",
           "date": "2026-12-19",
           "home": "Bembrive",
@@ -13241,6 +13237,12 @@
           "date": "2026-12-19",
           "home": "U.D.C. Txantrea K.K.E.",
           "venue": "Polideportivo Arrosadia (T)"
+        },
+        {
+          "away": "REYCO Burela FS",
+          "date": "2026-12-19T16:30:00",
+          "home": "At. Arnoia",
+          "venue": "Pabellón Municipal A Queixeira (POL)"
         },
         {
           "away": "FC Meigas",
@@ -14620,7 +14622,7 @@
         },
         {
           "away": "Futsal Cartonajes Pans Mataró",
-          "date": "2026-12-06T17:00:00",
+          "date": "2026-12-06T17:30:00",
           "home": "C.D. Parque Col. Santa Ana",
           "venue": "Pabelló Mpal. del Cabanyal (T)"
         }
@@ -18787,15 +18789,15 @@
   "_fetched": {
     "33836159|33892849": "2026-12-06T22:49:17+00:00",
     "33836159|33892850": "2026-12-06T22:49:23+00:00",
-    "33836163|33836164": "2026-12-06T23:04:57+00:00",
-    "33836163|33836165": "2026-12-06T13:37:46+00:00",
-    "33836163|33836166": "2026-12-06T13:37:57+00:00",
-    "33836163|33836167": "2026-12-06T13:53:10+00:00",
-    "33836163|33836168": "2026-12-06T13:53:38+00:00",
-    "33836163|33836169": "2026-12-06T13:53:21+00:00",
-    "33836179|33836180": "2026-12-06T23:05:58+00:00",
-    "33836181|33836182": "2026-12-06T23:06:09+00:00",
-    "33836181|33836183": "2026-12-06T14:09:17+00:00",
+    "33836163|33836164": "2026-12-08T02:11:04+00:00",
+    "33836163|33836165": "2026-12-08T02:11:15+00:00",
+    "33836163|33836166": "2026-12-08T02:26:26+00:00",
+    "33836163|33836167": "2026-12-08T02:26:38+00:00",
+    "33836163|33836168": "2026-12-08T02:27:00+00:00",
+    "33836163|33836169": "2026-12-08T02:26:49+00:00",
+    "33836179|33836180": "2026-12-08T02:42:24+00:00",
+    "33836181|33836182": "2026-12-08T02:42:35+00:00",
+    "33836181|33836183": "2026-12-08T02:42:46+00:00",
     "33836181|33836184": "2026-12-06T23:21:32+00:00",
     "33918407|33918408": "2026-12-06T23:04:34+00:00"
   }
