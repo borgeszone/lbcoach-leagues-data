@@ -1164,6 +1164,7 @@
   "33836181|33836184|J3|coviranuapogranadafsfemenino|iesluisdecamoens": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697759&NPcd_Pdf=1",
   "33836181|33836184|J3|doshermanasfscd|majadahondafsfafar4": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697754&NPcd_Pdf=1",
   "33836181|33836184|J3|globalcajaalbacetefs|martosfsjaenparaisointerior": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697753&NPcd_Pdf=1",
+  "33836181|33836184|J3|melillaciudaddeldeportetorreblancacf|cdlagarrovillafemenino": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70705254&NPcd_Pdf=1",
   "33836181|33836184|J4|almagrofsf|melillaciudaddeldeportetorreblancacf": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697765&NPcd_Pdf=1",
   "33836181|33836184|J4|atleticonavalcarnero|coviranuapogranadafsfemenino": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697760&NPcd_Pdf=1",
   "33836181|33836184|J4|cdlagarrovillafemenino|cdsalesianospuertollano": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70699422&NPcd_Pdf=1",
@@ -1439,7 +1440,7 @@
         },
         {
           "away": "Jaen Paraiso Interior F.S.",
-          "date": "2026-12-15T20:30:00",
+          "date": "2026-12-15T19:00:00",
           "home": "Barça",
           "venue": "Palau Blaugrana (T)"
         },
@@ -8839,7 +8840,7 @@
           "away": "Malta 97",
           "date": "2026-12-12T16:00:00",
           "home": "C.D. Chinguaro \"A\"",
-          "venue": "Polideportivo de El Medano (PIS)"
+          "venue": "Pabellón Municipal de Tasagaya (POL)"
         },
         {
           "away": "Gran Canaria FS",
@@ -17600,12 +17601,6 @@
           "venue": "Ciutat Esportiva Pabellón Futsal (PIS)"
         },
         {
-          "away": "Entrerrios Automatización",
-          "date": "2026-12-19T18:00:00",
-          "home": "Zambú CFS Pinatar Cerramientos Abatibles",
-          "venue": "Pab Príncipe de Asturias (PIS)"
-        },
-        {
           "away": "Ribera Navarra FS",
           "date": "2026-12-19",
           "home": "Sala 5 Martorell MCD Grup"
@@ -17615,6 +17610,12 @@
           "date": "2026-12-19T18:30:00",
           "home": "MRB FS Mostoles",
           "venue": "Pabellón Eva Manguan (POL)"
+        },
+        {
+          "away": "Entrerrios Automatización",
+          "date": "2026-12-19T19:00:00",
+          "home": "Zambú CFS Pinatar Cerramientos Abatibles",
+          "venue": "Pab Príncipe de Asturias (PIS)"
         }
       ],
       "15": [
@@ -17668,12 +17669,6 @@
       ],
       "16": [
         {
-          "away": "Xerez Toyota Nimauto",
-          "date": "2027-01-16",
-          "home": "Avanza Jaén Paraíso Interior",
-          "venue": "P.D. Olivo Arena (T)"
-        },
-        {
           "away": "Ribera Navarra FS",
           "date": "2027-01-16",
           "home": "REYCO Burela FS"
@@ -17695,6 +17690,12 @@
           "date": "2027-01-16",
           "home": "ElPozo Ciudad de Murcia",
           "venue": "Palacio de los Deportes (POL)"
+        },
+        {
+          "away": "Xerez Toyota Nimauto",
+          "date": "2027-01-16T18:00:00",
+          "home": "Avanza Jaén Paraíso Interior",
+          "venue": "P.D. Olivo Arena (T)"
         },
         {
           "away": "C.D. Melistar",
@@ -18797,18 +18798,18 @@
   },
   "_comment": "Cache persistente del calendario auto-generada por scrapers.calendar_cache. NO editar a mano. Las claves planas son actaUrls por partido; la seccion _calendars guarda las jornadas enteras tal y como las devolvio la PNFG. Cada run fusiona lo fresco con esta cache para que un rate-limit no borre datos que ya teniamos. Si una entrada deja de ser valida, borrala y la proxima ejecucion la volvera a resolver. Las claves llevan dentro el codigo de competicion, que cambia cada temporada, asi que las entradas de temporadas pasadas quedan inertes (no se podan solas).",
   "_fetched": {
-    "33836159|33892849": "2026-12-08T15:36:51+00:00",
-    "33836159|33892850": "2026-12-08T15:51:52+00:00",
+    "33836159|33892849": "2026-12-09T18:14:56+00:00",
+    "33836159|33892850": "2026-12-09T18:15:02+00:00",
     "33836163|33836164": "2026-12-09T02:25:46+00:00",
     "33836163|33836165": "2026-12-09T02:25:57+00:00",
     "33836163|33836166": "2026-12-09T02:41:10+00:00",
     "33836163|33836167": "2026-12-09T02:41:21+00:00",
-    "33836163|33836168": "2026-12-08T02:27:00+00:00",
+    "33836163|33836168": "2026-12-09T18:16:26+00:00",
     "33836163|33836169": "2026-12-09T02:41:32+00:00",
     "33836179|33836180": "2026-12-09T02:09:36+00:00",
     "33836181|33836182": "2026-12-09T02:24:48+00:00",
     "33836181|33836183": "2026-12-09T02:24:59+00:00",
-    "33836181|33836184": "2026-12-08T15:36:40+00:00",
-    "33918407|33918408": "2026-12-08T15:52:04+00:00"
+    "33836181|33836184": "2026-12-09T17:59:39+00:00",
+    "33918407|33918408": "2026-12-09T18:15:13+00:00"
   }
 }
