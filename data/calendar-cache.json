@@ -682,6 +682,13 @@
   "33836163|33836168|J12|lasallesanildelfonso|basileafutbolsalacd": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703294&NPcd_Pdf=1",
   "33836163|33836168|J12|lascuevecitasfs|novocomunidadesbugedofs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703293&NPcd_Pdf=1",
   "33836163|33836168|J12|malta97|cdsalesianostenerife": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703289&NPcd_Pdf=1",
+  "33836163|33836168|J13|adduggisanfernando|fslospinos": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703298&NPcd_Pdf=1",
+  "33836163|33836168|J13|cdchinguaroa|malta97": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703296&NPcd_Pdf=1",
+  "33836163|33836168|J13|cdcisnerosalter|cdtenerifeiberiatoscal": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703299&NPcd_Pdf=1",
+  "33836163|33836168|J13|cdsalesianostenerife|grancanariafs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703297&NPcd_Pdf=1",
+  "33836163|33836168|J13|cfscasajuvlamatanza|aguasdeteror": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703295&NPcd_Pdf=1",
+  "33836163|33836168|J13|novocomunidadesbugedofs|lasallesanildelfonso": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703301&NPcd_Pdf=1",
+  "33836163|33836168|J13|suntrypaguimesfs|lascuevecitasfs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703300&NPcd_Pdf=1",
   "33836163|33836168|J1|basileafutbolsalacd|cdcisnerosalter": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703200&NPcd_Pdf=1",
   "33836163|33836168|J1|cdtenerifeiberiatoscal|cdchinguaroa": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703203&NPcd_Pdf=1",
   "33836163|33836168|J1|fslospinos|cfscasajuvlamatanza": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703204&NPcd_Pdf=1",
@@ -8903,7 +8910,7 @@
           "away": "C.D. Chinguaro \"A\"",
           "date": "2026-12-19T17:00:00",
           "home": "Gran Canaria FS",
-          "venue": "Pabellón de Agaete (POL)"
+          "venue": "Pab. Juan Beltrán"
         },
         {
           "away": "C.D. Cisneros Alter",
@@ -11779,16 +11786,16 @@
           "venue": "Pabellón Municipal de Verín (PIS)"
         },
         {
+          "away": "STV Roldán F.S",
+          "date": "2026-12-19T18:30:00",
+          "home": "F.S.F. Castro Bloques Cando",
+          "venue": "P.M. Riberas de Lea (POL)"
+        },
+        {
           "away": "MRB Móstoles FSF",
           "date": "2026-12-19T19:00:00",
           "home": "Wanapix Aldelis InterSala 10 Zaragoza",
           "venue": "C.D.M. La Granja (T)"
-        },
-        {
-          "away": "STV Roldán F.S",
-          "date": "2026-12-19T19:30:00",
-          "home": "F.S.F. Castro Bloques Cando",
-          "venue": "P.M. Riberas de Lea (POL)"
         }
       ],
       "14": [
@@ -13230,26 +13237,8 @@
       ],
       "14": [
         {
-          "away": "Valdetires Ferrol F.S.F.",
-          "date": "2026-12-19",
-          "home": "CDE Muslera GSW \"A\"",
-          "venue": "Pab. Guillermo Cortés (POL)"
-        },
-        {
-          "away": "C.D. Segosala",
-          "date": "2026-12-19",
-          "home": "Bembrive",
-          "venue": "Pabellón Vicente Álvarez Núñez (PIS)"
-        },
-        {
-          "away": "Grupo FORMA-T Vilalba F.S.",
-          "date": "2026-12-19",
-          "home": "ENCE Marín Futsal",
-          "venue": "Pab. A Raña (PIS)"
-        },
-        {
           "away": "El Gaitero Rodiles FSF",
-          "date": "2026-12-19",
+          "date": "2026-12-19T12:00:00",
           "home": "CFS Gran Canaria Teldeportivo",
           "venue": "CD Gran Canaria Martin Freire"
         },
@@ -13258,6 +13247,24 @@
           "date": "2026-12-19T16:30:00",
           "home": "At. Arnoia",
           "venue": "Pabellón Municipal A Queixeira (POL)"
+        },
+        {
+          "away": "Grupo FORMA-T Vilalba F.S.",
+          "date": "2026-12-19T17:00:00",
+          "home": "ENCE Marín Futsal",
+          "venue": "Pab. A Raña (PIS)"
+        },
+        {
+          "away": "Valdetires Ferrol F.S.F.",
+          "date": "2026-12-19T18:00:00",
+          "home": "CDE Muslera GSW \"A\"",
+          "venue": "Pab. Guillermo Cortés (POL)"
+        },
+        {
+          "away": "C.D. Segosala",
+          "date": "2026-12-19T18:15:00",
+          "home": "Bembrive",
+          "venue": "Pabellón Vicente Álvarez Núñez (PIS)"
         },
         {
           "away": "A.D. Mioño FSF",
@@ -13286,12 +13293,6 @@
           "venue": "Pab. de Esteiro (POL)"
         },
         {
-          "away": "ENCE Marín Futsal",
-          "date": "2027-01-09",
-          "home": "C.D. Segosala",
-          "venue": "P.M. Pedro Delgado (POL)"
-        },
-        {
           "away": "C.D. Juventud del Círculo Católico",
           "date": "2027-01-09",
           "home": "Grupo FORMA-T Vilalba F.S."
@@ -13306,6 +13307,12 @@
           "date": "2027-01-09T16:30:00",
           "home": "El Gaitero Rodiles FSF",
           "venue": "P.M. Manuel Busto (POL)"
+        },
+        {
+          "away": "ENCE Marín Futsal",
+          "date": "2027-01-09T17:00:00",
+          "home": "C.D. Segosala",
+          "venue": "Polideportivo Arroyo De La Vega (PIS)"
         },
         {
           "away": "Bembrive",
@@ -14700,21 +14707,16 @@
       ],
       "14": [
         {
-          "away": "Lainco Esportiu Rubi F.S.",
-          "date": "2026-12-19",
-          "home": "Somriu Futbol Sala Ripollet",
-          "venue": "P.M.D. Joan Creus (POL)"
-        },
-        {
           "away": "CFS Autoescola Urgell Linyola",
           "date": "2026-12-19",
           "home": "Feme Castellón C.F.S.",
           "venue": "I.D. Chencho (T)"
         },
         {
-          "away": "AECS L Hospitalet",
-          "date": "2026-12-19",
-          "home": "SolarMon-Les Glories 2014 CD La Concordia"
+          "away": "Les Corts, A.E. \"B\"",
+          "date": "2026-12-19T16:00:00",
+          "home": "C.D. Parque Col. Santa Ana",
+          "venue": "Pabelló Mpal. del Cabanyal (T)"
         },
         {
           "away": "Futsal Cartonajes Pans Mataró",
@@ -14735,16 +14737,22 @@
           "venue": "Pabellón Eva Manguan (POL)"
         },
         {
-          "away": "Les Corts, A.E. \"B\"",
-          "date": "2026-12-19T20:00:00",
-          "home": "C.D. Parque Col. Santa Ana",
-          "venue": "Pabelló Mpal. del Cabanyal (T)"
-        },
-        {
           "away": "Grupo Reciclarte Cesar Augusta",
           "date": "2026-12-19T20:00:00",
           "home": "F.S. Sabadell",
           "venue": "Pabellón Can Balsach (PIS)"
+        },
+        {
+          "away": "AECS L Hospitalet",
+          "date": "2026-12-20T12:30:00",
+          "home": "SolarMon-Les Glories 2014 CD La Concordia",
+          "venue": "Camp del Ferro (T)"
+        },
+        {
+          "away": "Lainco Esportiu Rubi F.S.",
+          "date": "2026-12-20T13:30:00",
+          "home": "Somriu Futbol Sala Ripollet",
+          "venue": "P.M.D. Joan Creus (POL)"
         }
       ],
       "15": [
@@ -14834,8 +14842,9 @@
         },
         {
           "away": "Feme Castellón C.F.S.",
-          "date": "2027-01-17",
-          "home": "Futsal Cartonajes Pans Mataró"
+          "date": "2027-01-16T19:00:00",
+          "home": "Futsal Cartonajes Pans Mataró",
+          "venue": "P.M. Teresa Mª Roca (POL)"
         }
       ],
       "17": [
@@ -16132,17 +16141,6 @@
       ],
       "14": [
         {
-          "away": "Almagro F.S.F.",
-          "date": "2026-12-19",
-          "home": "Coviran UAPO Granada FS Femenino"
-        },
-        {
-          "away": "Majadahonda F.S.F./Afar 4",
-          "date": "2026-12-19",
-          "home": "C.F.S. Femenino San Fernando",
-          "venue": "Pab. Justo Gómez Salto (POL)"
-        },
-        {
           "away": "ARRIVA AD Alcorcón FSF",
           "date": "2026-12-19",
           "home": "CD Salesianos Puertollano",
@@ -16159,6 +16157,18 @@
           "date": "2026-12-19T16:00:00",
           "home": "UDAF Afanion \"A\"",
           "venue": "Pabellón Universitario Albacete"
+        },
+        {
+          "away": "Almagro F.S.F.",
+          "date": "2026-12-19T17:00:00",
+          "home": "Coviran UAPO Granada FS Femenino",
+          "venue": "Complejo.Deportivo Nuñez Blanca (PIS)"
+        },
+        {
+          "away": "Majadahonda F.S.F./Afar 4",
+          "date": "2026-12-19T18:30:00",
+          "home": "C.F.S. Femenino San Fernando",
+          "venue": "Pab. Justo Gómez Salto (POL)"
         },
         {
           "away": "Martos FS Jaén Paraíso Interior",
@@ -16192,11 +16202,6 @@
           "home": "CD La Garrovilla Femenino"
         },
         {
-          "away": "C.F.S. Femenino San Fernando",
-          "date": "2027-01-09",
-          "home": "Ramón Y Cajal Féminas"
-        },
-        {
           "away": "Melilla Ciudad del Deporte Torreblanca C. F.",
           "date": "2027-01-09",
           "home": "Martos FS Jaén Paraíso Interior",
@@ -16218,6 +16223,12 @@
           "date": "2027-01-09T20:00:00",
           "home": "Majadahonda F.S.F./Afar 4",
           "venue": "P.M. La Granadilla (POL)"
+        },
+        {
+          "away": "C.F.S. Femenino San Fernando",
+          "date": "2027-01-10T13:00:00",
+          "home": "Ramón Y Cajal Féminas",
+          "venue": "CD Guillermo Molina Ríos (POL)"
         },
         {
           "away": "Dos Hermanas F.S. C.D.",
@@ -18815,12 +18826,12 @@
     "33836163|33836165": "2026-12-11T06:12:56+00:00",
     "33836163|33836166": "2026-12-11T06:13:08+00:00",
     "33836163|33836167": "2026-12-11T06:28:19+00:00",
-    "33836163|33836168": "2026-12-09T18:16:26+00:00",
+    "33836163|33836168": "2026-12-12T01:36:43+00:00",
     "33836163|33836169": "2026-12-11T06:28:31+00:00",
-    "33836179|33836180": "2026-12-10T09:25:05+00:00",
-    "33836181|33836182": "2026-12-10T08:52:53+00:00",
-    "33836181|33836183": "2026-12-10T08:53:04+00:00",
-    "33836181|33836184": "2026-12-09T17:59:39+00:00",
+    "33836179|33836180": "2026-12-12T01:52:01+00:00",
+    "33836181|33836182": "2026-12-12T01:52:13+00:00",
+    "33836181|33836183": "2026-12-12T01:52:24+00:00",
+    "33836181|33836184": "2026-12-12T01:52:36+00:00",
     "33918407|33918408": "2026-12-11T06:12:22+00:00"
   }
 }
