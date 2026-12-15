@@ -1325,6 +1325,13 @@
   "33918407|33918408|J12|entrerriosautomatizacion|xereztoyotanimauto": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703530&NPcd_Pdf=1",
   "33918407|33918408|J12|gasifredatleticoibiza|familycashalzirafs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703531&NPcd_Pdf=1",
   "33918407|33918408|J12|reycoburelafs|sala5martorellmcdgrup": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703529&NPcd_Pdf=1",
+  "33918407|33918408|J13|cdleganesfs|mrbfsmostoles": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703537&NPcd_Pdf=1",
+  "33918407|33918408|J13|cdmelistar|elpozociudaddemurcia": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703540&NPcd_Pdf=1",
+  "33918407|33918408|J13|cefutsalgestorialuismataro|reycoburelafs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703539&NPcd_Pdf=1",
+  "33918407|33918408|J13|entrerriosautomatizacion|barcaatletic": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703536&NPcd_Pdf=1",
+  "33918407|33918408|J13|familycashalzirafs|avanzajaenparaisointerior": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703535&NPcd_Pdf=1",
+  "33918407|33918408|J13|unionafricaceutia|gasifredatleticoibiza": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703538&NPcd_Pdf=1",
+  "33918407|33918408|J13|zambucfspinatarcerramientosabatibles|sala5martorellmcdgrup": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703541&NPcd_Pdf=1",
   "33918407|33918408|J1|cdmelistar|zambucfspinatarcerramientosabatibles": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703443&NPcd_Pdf=1",
   "33918407|33918408|J1|cefutsalgestorialuismataro|unionafricaceutia": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703442&NPcd_Pdf=1",
   "33918407|33918408|J1|familycashalzirafs|cdleganesfs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70703439&NPcd_Pdf=1",
@@ -1739,7 +1746,7 @@
           "away": "O Parrulo Ferrol F.S.",
           "date": "2026-12-30T20:30:00",
           "home": "ElPozo Murcia Costa Cálida",
-          "venue": "Palacio de los Deportes de Murcia (POL)"
+          "venue": "Pabellón Principe de Asturias de Murcia (PIS)"
         }
       ],
       "2": [
@@ -3066,22 +3073,16 @@
           "venue": "Pabellón Municipal de Lugo (POL)"
         },
         {
-          "away": "C.D. Composala",
-          "date": "2026-12-19",
-          "home": "O Esteo F.S.",
-          "venue": "Pabellón Municipal de A Fraga (PIS)"
+          "away": "Caja Rural Atlético Benavente FS",
+          "date": "2026-12-19T16:00:00",
+          "home": "Grupo FORMA-T Vilalba F.S.",
+          "venue": "Municipal de Vilalba (HN)"
         },
         {
           "away": "Stellae Leis Pontevedra F.S.",
           "date": "2026-12-19T17:00:00",
           "home": "Caja Rural River Sala Zamora",
           "venue": "P.M. Angel Nieto (POL)"
-        },
-        {
-          "away": "Caja Rural Atlético Benavente FS",
-          "date": "2026-12-19T18:00:00",
-          "home": "Grupo FORMA-T Vilalba F.S.",
-          "venue": "Municipal de Vilalba (HN)"
         },
         {
           "away": "CD Albense FS",
@@ -3094,6 +3095,12 @@
           "date": "2026-12-19T18:30:00",
           "home": "C.D. Tierno Galván",
           "venue": "P.M. Lalo García (POL)"
+        },
+        {
+          "away": "C.D. Composala",
+          "date": "2026-12-19T19:00:00",
+          "home": "O Esteo F.S.",
+          "venue": "Pabellón Municipal de A Fraga (PIS)"
         },
         {
           "away": "S.D. Xove F.S.",
@@ -4538,12 +4545,6 @@
       ],
       "14": [
         {
-          "away": "A.D. Rioja Sala",
-          "date": "2026-12-19",
-          "home": "A.D. San Juan",
-          "venue": "A.D. San Juan (HA)"
-        },
-        {
           "away": "C.D. Juventud del Círculo Católico",
           "date": "2026-12-19T17:00:00",
           "home": "Mondrate C.D.",
@@ -4554,6 +4555,12 @@
           "date": "2026-12-19T18:00:00",
           "home": "Vulcanizados Ruiz Tafa FS",
           "venue": "IES Politécnico Tafalla (T)"
+        },
+        {
+          "away": "A.D. Rioja Sala",
+          "date": "2026-12-19T18:00:00",
+          "home": "A.D. San Juan",
+          "venue": "A.D. San Juan (HA)"
         },
         {
           "away": "CMO Valves Lauburu Ibarra",
@@ -14789,12 +14796,6 @@
       ],
       "14": [
         {
-          "away": "CFS Autoescola Urgell Linyola",
-          "date": "2026-12-19",
-          "home": "Feme Castellón C.F.S.",
-          "venue": "I.D. Chencho (T)"
-        },
-        {
           "away": "Les Corts, A.E. \"B\"",
           "date": "2026-12-19T16:00:00",
           "home": "C.D. Parque Col. Santa Ana",
@@ -14811,6 +14812,12 @@
           "date": "2026-12-19T16:00:00",
           "home": "AE Penya Esplugues Salvat Logística \"A\"",
           "venue": "C.E.M. Les Moreres (T)"
+        },
+        {
+          "away": "CFS Autoescola Urgell Linyola",
+          "date": "2026-12-19T16:00:00",
+          "home": "Feme Castellón C.F.S.",
+          "venue": "I.D. Chencho (T)"
         },
         {
           "away": "Club Deportivo Nou Turia FSF \"A\"",
@@ -14838,12 +14845,6 @@
         }
       ],
       "15": [
-        {
-          "away": "C.D. Parque Col. Santa Ana",
-          "date": "2027-01-09",
-          "home": "Lainco Esportiu Rubi F.S.",
-          "venue": "La Llana (T)"
-        },
         {
           "away": "F.S. Sabadell",
           "date": "2027-01-09",
@@ -14876,6 +14877,12 @@
           "date": "2027-01-09",
           "home": "AECS L Hospitalet",
           "venue": "P.M. Sán Feliú (POL)"
+        },
+        {
+          "away": "C.D. Parque Col. Santa Ana",
+          "date": "2027-01-09T16:30:00",
+          "home": "Lainco Esportiu Rubi F.S.",
+          "venue": "La Llana (T)"
         },
         {
           "away": "AE Penya Esplugues Salvat Logística \"A\"",
@@ -16223,12 +16230,6 @@
       ],
       "14": [
         {
-          "away": "ARRIVA AD Alcorcón FSF",
-          "date": "2026-12-19",
-          "home": "CD Salesianos Puertollano",
-          "venue": "P.M. Santiago Cañizares (POL)"
-        },
-        {
           "away": "Ramón Y Cajal Féminas",
           "date": "2026-12-19T12:00:00",
           "home": "I.E.S. Luis de Camoens",
@@ -16263,6 +16264,12 @@
           "date": "2026-12-20T12:00:00",
           "home": "Melilla Ciudad del Deporte Torreblanca C. F.",
           "venue": "Pab. Lázaro Fernández (POL)"
+        },
+        {
+          "away": "ARRIVA AD Alcorcón FSF",
+          "date": "2026-12-20T12:00:00",
+          "home": "CD Salesianos Puertollano",
+          "venue": "P.M. Santiago Cañizares (POL)"
         },
         {
           "away": "Globalcaja Albacete F.S.",
@@ -16308,7 +16315,7 @@
         },
         {
           "away": "C.F.S. Femenino San Fernando",
-          "date": "2027-01-10T13:00:00",
+          "date": "2027-01-10T12:00:00",
           "home": "Ramón Y Cajal Féminas",
           "venue": "CD Guillermo Molina Ríos (POL)"
         },
@@ -17779,15 +17786,9 @@
         },
         {
           "away": "C.D. Leganés F.S.",
-          "date": "2027-01-16",
+          "date": "2027-01-16T17:00:00",
           "home": "C.E. Futsal Gestoria Luis Mataró",
           "venue": "P.M. Teresa Mª Roca (POL)"
-        },
-        {
-          "away": "Barça Atlètic",
-          "date": "2027-01-16",
-          "home": "ElPozo Ciudad de Murcia",
-          "venue": "Palacio de los Deportes (POL)"
         },
         {
           "away": "Xerez Toyota Nimauto",
@@ -17818,6 +17819,12 @@
           "date": "2027-01-16T19:00:00",
           "home": "Unión África Ceutí \"A\"",
           "venue": "P.M. Guillermo Molina Ríos (POL)"
+        },
+        {
+          "away": "Barça Atlètic",
+          "date": "2027-01-16T19:45:00",
+          "home": "ElPozo Ciudad de Murcia",
+          "venue": "Palacio de los Deportes (POL)"
         }
       ],
       "17": [
@@ -18902,18 +18909,18 @@
   },
   "_comment": "Cache persistente del calendario auto-generada por scrapers.calendar_cache. NO editar a mano. Las claves planas son actaUrls por partido; la seccion _calendars guarda las jornadas enteras tal y como las devolvio la PNFG. Cada run fusiona lo fresco con esta cache para que un rate-limit no borre datos que ya teniamos. Si una entrada deja de ser valida, borrala y la proxima ejecucion la volvera a resolver. Las claves llevan dentro el codigo de competicion, que cambia cada temporada, asi que las entradas de temporadas pasadas quedan inertes (no se podan solas).",
   "_fetched": {
-    "33836159|33892849": "2026-12-14T04:20:41+00:00",
-    "33836159|33892850": "2026-12-14T04:20:53+00:00",
-    "33836163|33836164": "2026-12-13T08:41:34+00:00",
-    "33836163|33836165": "2026-12-13T08:56:51+00:00",
-    "33836163|33836166": "2026-12-13T08:57:09+00:00",
+    "33836159|33892849": "2026-12-15T19:52:29+00:00",
+    "33836159|33892850": "2026-12-15T19:52:35+00:00",
+    "33836163|33836164": "2026-12-15T20:08:09+00:00",
+    "33836163|33836165": "2026-12-15T20:08:20+00:00",
+    "33836163|33836166": "2026-12-15T20:08:31+00:00",
     "33836163|33836167": "2026-12-13T08:57:26+00:00",
     "33836163|33836168": "2026-12-13T09:13:00+00:00",
     "33836163|33836169": "2026-12-13T09:12:43+00:00",
     "33836179|33836180": "2026-12-14T03:49:34+00:00",
-    "33836181|33836182": "2026-12-14T04:04:51+00:00",
-    "33836181|33836183": "2026-12-14T04:05:08+00:00",
-    "33836181|33836184": "2026-12-14T04:05:24+00:00",
-    "33918407|33918408": "2026-12-11T06:12:22+00:00"
+    "33836181|33836182": "2026-12-15T19:36:56+00:00",
+    "33836181|33836183": "2026-12-15T19:37:07+00:00",
+    "33836181|33836184": "2026-12-15T19:52:18+00:00",
+    "33918407|33918408": "2026-12-15T19:52:46+00:00"
   }
 }
