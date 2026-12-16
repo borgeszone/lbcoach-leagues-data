@@ -8972,12 +8972,6 @@
           "venue": "Pabellón Mpal. Manuel de Falla (PIS)"
         },
         {
-          "away": "NovoComunidades-Bugedo FS",
-          "date": "2026-12-18T21:00:00",
-          "home": "Basilea Futbol Sala C.D.",
-          "venue": "Pabellón Chano Melián"
-        },
-        {
           "away": "Aguas de Teror",
           "date": "2026-12-19",
           "home": "Doctoral FS"
@@ -8999,6 +8993,12 @@
           "date": "2026-12-19T17:00:00",
           "home": "Gran Canaria FS",
           "venue": "Pab. Juan Beltrán"
+        },
+        {
+          "away": "NovoComunidades-Bugedo FS",
+          "date": "2026-12-19T17:00:00",
+          "home": "Basilea Futbol Sala C.D.",
+          "venue": "Pabellón Chano Melián"
         },
         {
           "away": "C.D. Cisneros Alter",
@@ -9353,7 +9353,7 @@
           "away": "C.D. Tenerife Iberia Toscal",
           "date": "2027-02-13T17:00:00",
           "home": "Gran Canaria FS",
-          "venue": "Pabellón de Agaete (POL)"
+          "venue": "Pab. Juan Beltrán"
         }
       ],
       "21": [
@@ -9446,7 +9446,7 @@
           "away": "La Salle San Ildelfonso",
           "date": "2027-02-27T17:00:00",
           "home": "Gran Canaria FS",
-          "venue": "Pabellón de Agaete (POL)"
+          "venue": "Pab. Juan Beltrán"
         },
         {
           "away": "Doctoral FS",
@@ -9641,7 +9641,7 @@
           "away": "C.D. Cisneros Alter",
           "date": "2027-04-10T17:00:00",
           "home": "Gran Canaria FS",
-          "venue": "Pabellón de Agaete (POL)"
+          "venue": "Pab. Juan Beltrán"
         },
         {
           "away": "NovoComunidades-Bugedo FS",
@@ -9734,7 +9734,7 @@
           "away": "C.D. Salesianos Tenerife",
           "date": "2027-04-24T17:00:00",
           "home": "Gran Canaria FS",
-          "venue": "Pabellón de Agaete (POL)"
+          "venue": "Pab. Juan Beltrán"
         },
         {
           "away": "Doctoral FS",
@@ -9862,7 +9862,7 @@
           "away": "C.F.S. Casa Juv. La Matanza",
           "date": "2027-05-08T17:00:00",
           "home": "Gran Canaria FS",
-          "venue": "Pabellón de Agaete (POL)"
+          "venue": "Pab. Juan Beltrán"
         },
         {
           "away": "C.D. Chinguaro \"A\"",
@@ -10468,7 +10468,7 @@
         },
         {
           "away": "Crevillent Futsal Starts \"A\"",
-          "date": "2026-12-19T19:00:00",
+          "date": "2026-12-19T18:00:00",
           "home": "Imperio Los Rosales",
           "venue": "CD Guillermo Molina Ríos (POL)"
         },
@@ -11985,11 +11985,6 @@
       ],
       "16": [
         {
-          "away": "Rodiles F.S. \"A\"",
-          "date": "2027-01-16",
-          "home": "AE Les Corts UBAE"
-        },
-        {
           "away": "Melilla Ciudad del Deporte Torreblanca C. F.",
           "date": "2027-01-16",
           "home": "Estrela Revoltosa Verín FSF"
@@ -12012,6 +12007,12 @@
           "venue": "P.M. Gabriel Pérez Sánchez (POL)"
         },
         {
+          "away": "Rodiles F.S. \"A\"",
+          "date": "2027-01-16T16:00:00",
+          "home": "AE Les Corts UBAE",
+          "venue": "Pabellón Municipal La Illa Diagonal (PIS)"
+        },
+        {
           "away": "Atlético Navalcarnero",
           "date": "2027-01-16T17:00:00",
           "home": "Ourense Ontime",
@@ -12031,11 +12032,6 @@
         }
       ],
       "17": [
-        {
-          "away": "Ceuta Agrupación Deportiva",
-          "date": "2027-01-23",
-          "home": "F.S.F. Castro Bloques Cando"
-        },
         {
           "away": "Nueces de Ronda Atlético Torcal FS",
           "date": "2027-01-23",
@@ -12075,6 +12071,12 @@
           "date": "2027-01-23T18:30:00",
           "home": "MRB Móstoles FSF",
           "venue": "Pabellón Eva Manguan (POL)"
+        },
+        {
+          "away": "Ceuta Agrupación Deportiva",
+          "date": "2027-01-23T19:30:00",
+          "home": "F.S.F. Castro Bloques Cando",
+          "venue": "P.M. Riberas de Lea (POL)"
         }
       ],
       "18": [
@@ -12087,11 +12089,6 @@
           "away": "LBTL Futsal Alcantarilla",
           "date": "2027-02-06",
           "home": "Atlético Navalcarnero"
-        },
-        {
-          "away": "Melilla Ciudad del Deporte Torreblanca C. F.",
-          "date": "2027-02-06",
-          "home": "Rodiles F.S. \"A\""
         },
         {
           "away": "ARRIVA AD Alcorcón FSF",
@@ -12121,14 +12118,14 @@
           "date": "2027-02-06T18:30:00",
           "home": "Poio Pescamar FS",
           "venue": "Pab. Mun. de Poio (POL)"
+        },
+        {
+          "away": "Melilla Ciudad del Deporte Torreblanca C. F.",
+          "date": "2027-02-06T19:00:00",
+          "home": "Rodiles F.S. \"A\""
         }
       ],
       "19": [
-        {
-          "away": "AE Les Corts UBAE",
-          "date": "2027-02-13",
-          "home": "F.S.F. Castro Bloques Cando"
-        },
         {
           "away": "C.D. Guadalcacín F.S.",
           "date": "2027-02-13",
@@ -12168,6 +12165,12 @@
           "date": "2027-02-13T19:00:00",
           "home": "Wanapix Aldelis InterSala 10 Zaragoza",
           "venue": "C.D.M. La Granja (T)"
+        },
+        {
+          "away": "AE Les Corts UBAE",
+          "date": "2027-02-13T19:30:00",
+          "home": "F.S.F. Castro Bloques Cando",
+          "venue": "P.M. Riberas de Lea (POL)"
         }
       ],
       "2": [
@@ -12267,11 +12270,6 @@
       ],
       "21": [
         {
-          "away": "Ourense Ontime",
-          "date": "2027-02-27",
-          "home": "F.S.F. Castro Bloques Cando"
-        },
-        {
           "away": "ARRIVA AD Alcorcón FSF",
           "date": "2027-02-27",
           "home": "Estrela Revoltosa Verín FSF"
@@ -12309,6 +12307,12 @@
           "date": "2027-02-27T19:00:00",
           "home": "Wanapix Aldelis InterSala 10 Zaragoza",
           "venue": "C.D.M. La Granja (T)"
+        },
+        {
+          "away": "Ourense Ontime",
+          "date": "2027-02-27T19:30:00",
+          "home": "F.S.F. Castro Bloques Cando",
+          "venue": "P.M. Riberas de Lea (POL)"
         }
       ],
       "22": [
@@ -12360,11 +12364,6 @@
       ],
       "23": [
         {
-          "away": "MRB Móstoles FSF",
-          "date": "2027-04-03",
-          "home": "F.S.F. Castro Bloques Cando"
-        },
-        {
           "away": "LBTL Futsal Alcantarilla",
           "date": "2027-04-03",
           "home": "Ceuta Agrupación Deportiva"
@@ -12401,6 +12400,12 @@
           "date": "2027-04-03T19:00:00",
           "home": "Wanapix Aldelis InterSala 10 Zaragoza",
           "venue": "C.D.M. La Granja (T)"
+        },
+        {
+          "away": "MRB Móstoles FSF",
+          "date": "2027-04-03T19:30:00",
+          "home": "F.S.F. Castro Bloques Cando",
+          "venue": "P.M. Riberas de Lea (POL)"
         }
       ],
       "24": [
@@ -12451,11 +12456,6 @@
       ],
       "25": [
         {
-          "away": "Atlético Navalcarnero",
-          "date": "2027-04-24",
-          "home": "F.S.F. Castro Bloques Cando"
-        },
-        {
           "away": "C.D. Guadalcacín F.S.",
           "date": "2027-04-24",
           "home": "AE Les Corts UBAE"
@@ -12472,7 +12472,7 @@
         },
         {
           "away": "Ceuta Agrupación Deportiva",
-          "date": "2027-04-24T16:30:00",
+          "date": "2027-04-24T13:00:00",
           "home": "Melilla Ciudad del Deporte Torreblanca C. F.",
           "venue": "Pab. Javier Imbroda Ortiz (POL)"
         },
@@ -12493,14 +12493,15 @@
           "date": "2027-04-24T19:00:00",
           "home": "Wanapix Aldelis InterSala 10 Zaragoza",
           "venue": "C.D.M. La Granja (T)"
+        },
+        {
+          "away": "Atlético Navalcarnero",
+          "date": "2027-04-24T19:30:00",
+          "home": "F.S.F. Castro Bloques Cando",
+          "venue": "P.M. Riberas de Lea (POL)"
         }
       ],
       "26": [
-        {
-          "away": "Estrela Revoltosa Verín FSF",
-          "date": "2027-05-01",
-          "home": "F.S.F. Castro Bloques Cando"
-        },
         {
           "away": "STV Roldán F.S",
           "date": "2027-05-01",
@@ -12538,6 +12539,12 @@
           "date": "2027-05-01T18:30:00",
           "home": "Melilla Ciudad del Deporte Torreblanca C. F.",
           "venue": "Pab. Javier Imbroda Ortiz (POL)"
+        },
+        {
+          "away": "Estrela Revoltosa Verín FSF",
+          "date": "2027-05-01T19:30:00",
+          "home": "F.S.F. Castro Bloques Cando",
+          "venue": "P.M. Riberas de Lea (POL)"
         }
       ],
       "27": [
@@ -12589,11 +12596,6 @@
       ],
       "28": [
         {
-          "away": "Wanapix Aldelis InterSala 10 Zaragoza",
-          "date": "2027-05-15",
-          "home": "F.S.F. Castro Bloques Cando"
-        },
-        {
           "away": "Nueces de Ronda Atlético Torcal FS",
           "date": "2027-05-15",
           "home": "Ceuta Agrupación Deportiva"
@@ -12630,6 +12632,12 @@
           "date": "2027-05-15T18:30:00",
           "home": "Melilla Ciudad del Deporte Torreblanca C. F.",
           "venue": "Pab. Javier Imbroda Ortiz (POL)"
+        },
+        {
+          "away": "Wanapix Aldelis InterSala 10 Zaragoza",
+          "date": "2027-05-15T19:30:00",
+          "home": "F.S.F. Castro Bloques Cando",
+          "venue": "P.M. Riberas de Lea (POL)"
         }
       ],
       "29": [
@@ -12731,11 +12739,6 @@
       ],
       "30": [
         {
-          "away": "Poio Pescamar FS",
-          "date": "2027-05-29",
-          "home": "F.S.F. Castro Bloques Cando"
-        },
-        {
           "away": "C.D. Guadalcacín F.S.",
           "date": "2027-05-29",
           "home": "Ceuta Agrupación Deportiva"
@@ -12772,6 +12775,12 @@
           "date": "2027-05-29T18:30:00",
           "home": "Melilla Ciudad del Deporte Torreblanca C. F.",
           "venue": "Pab. Javier Imbroda Ortiz (POL)"
+        },
+        {
+          "away": "Poio Pescamar FS",
+          "date": "2027-05-29T19:30:00",
+          "home": "F.S.F. Castro Bloques Cando",
+          "venue": "P.M. Riberas de Lea (POL)"
         }
       ],
       "4": [
@@ -18914,10 +18923,10 @@
     "33836163|33836164": "2026-12-15T20:08:09+00:00",
     "33836163|33836165": "2026-12-15T20:08:20+00:00",
     "33836163|33836166": "2026-12-15T20:08:31+00:00",
-    "33836163|33836167": "2026-12-13T08:57:26+00:00",
-    "33836163|33836168": "2026-12-13T09:13:00+00:00",
-    "33836163|33836169": "2026-12-13T09:12:43+00:00",
-    "33836179|33836180": "2026-12-14T03:49:34+00:00",
+    "33836163|33836167": "2026-12-16T09:30:19+00:00",
+    "33836163|33836168": "2026-12-16T09:45:41+00:00",
+    "33836163|33836169": "2026-12-16T09:45:30+00:00",
+    "33836179|33836180": "2026-12-16T09:46:04+00:00",
     "33836181|33836182": "2026-12-15T19:36:56+00:00",
     "33836181|33836183": "2026-12-15T19:37:07+00:00",
     "33836181|33836184": "2026-12-15T19:52:18+00:00",
