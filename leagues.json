@@ -1,6 +1,6 @@
 {
   "version": "2026-2027",
-  "lastUpdated": "2026-12-16T21:12:57+00:00",
+  "lastUpdated": "2026-12-17T06:03:08+00:00",
   "warnings": [
     "rfef: data/rfef-fallback.json es de '2025-2026' y se pidió '2026-2027': se ignora (no se rellenan divisiones con equipos de otra temporada)",
     "rfef: la PNFG cortó a mitad de run y no se le pidió nada más; lo que falta sale de la caché y del JSON anterior, y lo pide el run siguiente",
@@ -10481,8 +10481,8 @@
                   ]
                 }
               ],
-              "jornadasTotal": 30,
-              "teamsSource": "calendario"
+              "teamsSource": "calendario",
+              "jornadasTotal": 30
             },
             {
               "id": "g5",
@@ -12212,8 +12212,8 @@
                   ]
                 }
               ],
-              "jornadasTotal": 30,
-              "teamsSource": "calendario"
+              "teamsSource": "calendario",
+              "jornadasTotal": 30
             },
             {
               "id": "g6",
@@ -13943,8 +13943,8 @@
                   ]
                 }
               ],
-              "jornadasTotal": 30,
-              "teamsSource": "calendario"
+              "teamsSource": "calendario",
+              "jornadasTotal": 30
             }
           ],
           "rules": {
@@ -15672,8 +15672,8 @@
               ]
             }
           ],
-          "jornadasTotal": 30,
           "teamsSource": "calendario",
+          "jornadasTotal": 30,
           "rules": {
             "season": "2026-2027",
             "title": "Normas reguladoras y bases de competición de fútbol sala femenino 2026/2027",
