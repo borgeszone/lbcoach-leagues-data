@@ -11897,11 +11897,6 @@
           "home": "Rodiles F.S. \"A\""
         },
         {
-          "away": "LBTL Futsal Alcantarilla",
-          "date": "2027-01-05",
-          "home": "STV Roldán F.S"
-        },
-        {
           "away": "Estrela Revoltosa Verín FSF",
           "date": "2027-01-05T12:00:00",
           "home": "Ourense Ontime",
@@ -11936,6 +11931,12 @@
           "date": "2027-01-06T18:00:00",
           "home": "Poio Pescamar FS",
           "venue": "Pab. Mun. de Poio (POL)"
+        },
+        {
+          "away": "LBTL Futsal Alcantarilla",
+          "date": "2027-01-06T18:00:00",
+          "home": "STV Roldán F.S",
+          "venue": "P.M. Gabriel Pérez Sánchez (POL)"
         }
       ],
       "15": [
@@ -13441,11 +13442,6 @@
           "home": "Club Deportivo Teidaya \"A\""
         },
         {
-          "away": "CFS Gran Canaria Teldeportivo",
-          "date": "2027-01-16",
-          "home": "Grupo FORMA-T Vilalba F.S."
-        },
-        {
           "away": "C.D. Juventud del Círculo Católico",
           "date": "2027-01-16",
           "home": "C.D. Segosala",
@@ -13479,6 +13475,12 @@
           "date": "2027-01-16T19:00:00",
           "home": "FC Meigas",
           "venue": "Pabellón De Bertamirans (PIS)"
+        },
+        {
+          "away": "CFS Gran Canaria Teldeportivo",
+          "date": "2027-01-16T19:30:00",
+          "home": "Grupo FORMA-T Vilalba F.S.",
+          "venue": "Municipal de Vilalba (HN)"
         }
       ],
       "17": [
@@ -13549,12 +13551,6 @@
           "venue": "P.M. Pedro Delgado (POL)"
         },
         {
-          "away": "CFS Gran Canaria Teldeportivo",
-          "date": "2027-02-06",
-          "home": "REYCO Burela FS",
-          "venue": "P.M. Vista Alegre (POL)"
-        },
-        {
           "away": "C.D. Juventud del Círculo Católico",
           "date": "2027-02-06",
           "home": "Valdetires Ferrol F.S.F.",
@@ -13570,6 +13566,12 @@
           "date": "2027-02-06",
           "home": "Bembrive",
           "venue": "Pabellón Vicente Álvarez Núñez (PIS)"
+        },
+        {
+          "away": "CFS Gran Canaria Teldeportivo",
+          "date": "2027-02-06T18:45:00",
+          "home": "REYCO Burela FS",
+          "venue": "P.M. Vista Alegre (POL)"
         },
         {
           "away": "A.D. Mioño FSF",
@@ -14863,12 +14865,6 @@
           "home": "Les Corts, A.E. \"B\""
         },
         {
-          "away": "Club Deportivo San Pablo Ibiza",
-          "date": "2027-01-09",
-          "home": "Grupo Reciclarte Cesar Augusta",
-          "venue": "C.D.M. La Granja (T)"
-        },
-        {
           "away": "Feme Castellón C.F.S.",
           "date": "2027-01-09",
           "home": "Entrerrios Automatización"
@@ -14889,6 +14885,12 @@
           "date": "2027-01-09",
           "home": "AECS L Hospitalet",
           "venue": "P.M. Sán Feliú (POL)"
+        },
+        {
+          "away": "Club Deportivo San Pablo Ibiza",
+          "date": "2027-01-09T16:00:00",
+          "home": "Grupo Reciclarte Cesar Augusta",
+          "venue": "C.D.M. La Granja (T)"
         },
         {
           "away": "C.D. Parque Col. Santa Ana",
@@ -14973,12 +14975,6 @@
           "venue": "I.D. Chencho (T)"
         },
         {
-          "away": "Les Corts, A.E. \"B\"",
-          "date": "2027-01-23",
-          "home": "AE Penya Esplugues Salvat Logística \"A\"",
-          "venue": "C.E.M. Les Moreres (T)"
-        },
-        {
           "away": "Lainco Esportiu Rubi F.S.",
           "date": "2027-01-23",
           "home": "Club Deportivo San Pablo Ibiza"
@@ -14987,6 +14983,12 @@
           "away": "C.D. Parque Col. Santa Ana",
           "date": "2027-01-23",
           "home": "F.S. Sabadell"
+        },
+        {
+          "away": "Les Corts, A.E. \"B\"",
+          "date": "2027-01-23T16:00:00",
+          "home": "AE Penya Esplugues Salvat Logística \"A\"",
+          "venue": "C.E.M. Les Moreres (T)"
         },
         {
           "away": "Futsal Cartonajes Pans Mataró",
@@ -18921,18 +18923,18 @@
   },
   "_comment": "Cache persistente del calendario auto-generada por scrapers.calendar_cache. NO editar a mano. Las claves planas son actaUrls por partido; la seccion _calendars guarda las jornadas enteras tal y como las devolvio la PNFG. Cada run fusiona lo fresco con esta cache para que un rate-limit no borre datos que ya teniamos. Si una entrada deja de ser valida, borrala y la proxima ejecucion la volvera a resolver. Las claves llevan dentro el codigo de competicion, que cambia cada temporada, asi que las entradas de temporadas pasadas quedan inertes (no se podan solas).",
   "_fetched": {
-    "33836159|33892849": "2026-12-15T19:52:29+00:00",
-    "33836159|33892850": "2026-12-15T19:52:35+00:00",
+    "33836159|33892849": "2026-12-18T05:47:23+00:00",
+    "33836159|33892850": "2026-12-18T05:47:29+00:00",
     "33836163|33836164": "2026-12-17T20:52:30+00:00",
     "33836163|33836165": "2026-12-17T20:52:41+00:00",
     "33836163|33836166": "2026-12-17T20:52:52+00:00",
     "33836163|33836167": "2026-12-17T20:53:03+00:00",
     "33836163|33836168": "2026-12-17T21:08:26+00:00",
     "33836163|33836169": "2026-12-17T20:53:15+00:00",
-    "33836179|33836180": "2026-12-16T09:46:04+00:00",
-    "33836181|33836182": "2026-12-15T19:36:56+00:00",
-    "33836181|33836183": "2026-12-15T19:37:07+00:00",
-    "33836181|33836184": "2026-12-15T19:52:18+00:00",
+    "33836179|33836180": "2026-12-18T05:31:39+00:00",
+    "33836181|33836182": "2026-12-18T05:31:50+00:00",
+    "33836181|33836183": "2026-12-18T05:47:01+00:00",
+    "33836181|33836184": "2026-12-18T05:47:13+00:00",
     "33918407|33918408": "2026-12-17T20:37:12+00:00"
   }
 }
