@@ -971,7 +971,14 @@
   "33836179|33836180|J12|nuecesderondaatleticotorcalfs|poiopescamarfs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70696841&NPcd_Pdf=1",
   "33836179|33836180|J12|ourenseontime|fsfcastrobloquescando": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70696839&NPcd_Pdf=1",
   "33836179|33836180|J12|stvroldanfs|aelescortsubae": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70696840&NPcd_Pdf=1",
+  "33836179|33836180|J13|aelescortsubae|nuecesderondaatleticotorcalfs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70696845&NPcd_Pdf=1",
+  "33836179|33836180|J13|arrivaadalcorconfsf|ourenseontime": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70696842&NPcd_Pdf=1",
+  "33836179|33836180|J13|cdguadalcacinfs|ceutaagrupaciondeportiva": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70696847&NPcd_Pdf=1",
+  "33836179|33836180|J13|estrelarevoltosaverinfsf|poiopescamarfs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70696846&NPcd_Pdf=1",
+  "33836179|33836180|J13|fsfcastrobloquescando|stvroldanfs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70696844&NPcd_Pdf=1",
+  "33836179|33836180|J13|lbtlfutsalalcantarilla|rodilesfsa": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70696843&NPcd_Pdf=1",
   "33836179|33836180|J13|melillaciudaddeldeportetorreblancacf|atleticonavalcarnero": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70696848&NPcd_Pdf=1",
+  "33836179|33836180|J13|wanapixaldelisintersala10zaragoza|mrbmostolesfsf": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70696849&NPcd_Pdf=1",
   "33836179|33836180|J1|arrivaadalcorconfsf|cdguadalcacinfs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70696746&NPcd_Pdf=1",
   "33836179|33836180|J1|estrelarevoltosaverinfsf|fsfcastrobloquescando": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70696748&NPcd_Pdf=1",
   "33836179|33836180|J1|lbtlfutsalalcantarilla|ceutaagrupaciondeportiva": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70696747&NPcd_Pdf=1",
@@ -11946,7 +11953,7 @@
         },
         {
           "away": "Nueces de Ronda Atlético Torcal FS",
-          "date": "2026-12-19T13:00:00",
+          "date": "2026-12-19T13:03:00",
           "home": "AE Les Corts UBAE",
           "venue": "Palacio Municipal de Deportes L'Illa (1) (PIS)"
         },
@@ -12122,11 +12129,6 @@
       ],
       "17": [
         {
-          "away": "Nueces de Ronda Atlético Torcal FS",
-          "date": "2027-01-23",
-          "home": "Estrela Revoltosa Verín FSF"
-        },
-        {
           "away": "Rodiles F.S. \"A\"",
           "date": "2027-01-23",
           "home": "C.D. Guadalcacín F.S."
@@ -12148,6 +12150,12 @@
           "date": "2027-01-23T16:30:00",
           "home": "Melilla Ciudad del Deporte Torreblanca C. F.",
           "venue": "Pab. Javier Imbroda Ortiz (POL)"
+        },
+        {
+          "away": "Nueces de Ronda Atlético Torcal FS",
+          "date": "2027-01-23T17:30:00",
+          "home": "Estrela Revoltosa Verín FSF",
+          "venue": "Pabellón Municipal de Verín (PIS)"
         },
         {
           "away": "AE Les Corts UBAE",
@@ -19017,7 +19025,7 @@
     "33836163|33836167": "2026-12-20T14:54:30+00:00",
     "33836163|33836168": "2026-12-20T15:10:20+00:00",
     "33836163|33836169": "2026-12-20T15:10:06+00:00",
-    "33836179|33836180": "2026-12-19T05:22:23+00:00",
+    "33836179|33836180": "2026-12-20T20:10:43+00:00",
     "33836181|33836182": "2026-12-20T05:12:01+00:00",
     "33836181|33836183": "2026-12-20T05:27:18+00:00",
     "33836181|33836184": "2026-12-20T05:27:35+00:00",
