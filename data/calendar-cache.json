@@ -7628,7 +7628,7 @@
         },
         {
           "away": "Colegio El Valle C.D.",
-          "date": "2026-12-20T13:15:00",
+          "date": "2026-12-20T13:17:00",
           "home": "Inter JP Financial F.S.",
           "venue": "P.M. Espartales (POL)"
         }
@@ -11984,11 +11984,6 @@
       ],
       "14": [
         {
-          "away": "Wanapix Aldelis InterSala 10 Zaragoza",
-          "date": "2027-01-05",
-          "home": "Rodiles F.S. \"A\""
-        },
-        {
           "away": "Estrela Revoltosa Verín FSF",
           "date": "2027-01-05T12:00:00",
           "home": "Ourense Ontime",
@@ -12005,6 +12000,12 @@
           "date": "2027-01-05T16:30:00",
           "home": "ARRIVA AD Alcorcón FSF",
           "venue": "P.M. Los Cantos (POL)"
+        },
+        {
+          "away": "Wanapix Aldelis InterSala 10 Zaragoza",
+          "date": "2027-01-05T17:00:00",
+          "home": "Rodiles F.S. \"A\"",
+          "venue": "P.M. de Villaviciosa (POL)"
         },
         {
           "away": "C.D. Guadalcacín F.S.",
@@ -12129,11 +12130,6 @@
       ],
       "17": [
         {
-          "away": "Rodiles F.S. \"A\"",
-          "date": "2027-01-23",
-          "home": "C.D. Guadalcacín F.S."
-        },
-        {
           "away": "STV Roldán F.S",
           "date": "2027-01-23T11:00:00",
           "home": "Wanapix Aldelis InterSala 10 Zaragoza",
@@ -12162,6 +12158,12 @@
           "date": "2027-01-23T18:00:00",
           "home": "LBTL Futsal Alcantarilla",
           "venue": "P.M. Amigos del Fútbol Sala Jara Carrillo (POL)"
+        },
+        {
+          "away": "Rodiles F.S. \"A\"",
+          "date": "2027-01-23T18:30:00",
+          "home": "C.D. Guadalcacín F.S.",
+          "venue": "P.M.de Guadalcacín (POL)"
         },
         {
           "away": "Ourense Ontime",
@@ -12332,11 +12334,6 @@
           "home": "AE Les Corts UBAE"
         },
         {
-          "away": "Wanapix Aldelis InterSala 10 Zaragoza",
-          "date": "2027-02-20",
-          "home": "C.D. Guadalcacín F.S."
-        },
-        {
           "away": "F.S.F. Castro Bloques Cando",
           "date": "2027-02-20",
           "home": "Rodiles F.S. \"A\""
@@ -12357,6 +12354,12 @@
           "date": "2027-02-20T18:00:00",
           "home": "Nueces de Ronda Atlético Torcal FS",
           "venue": "P.M. Guadaljaire (POL)"
+        },
+        {
+          "away": "Wanapix Aldelis InterSala 10 Zaragoza",
+          "date": "2027-02-20T18:30:00",
+          "home": "C.D. Guadalcacín F.S.",
+          "venue": "P.M.de Guadalcacín (POL)"
         },
         {
           "away": "ARRIVA AD Alcorcón FSF",
@@ -19019,13 +19022,13 @@
   "_fetched": {
     "33836159|33892849": "2026-12-21T05:48:33+00:00",
     "33836159|33892850": "2026-12-21T05:48:39+00:00",
-    "33836163|33836164": "2026-12-20T14:38:27+00:00",
-    "33836163|33836165": "2026-12-20T14:53:50+00:00",
-    "33836163|33836166": "2026-12-20T14:54:06+00:00",
-    "33836163|33836167": "2026-12-20T14:54:30+00:00",
-    "33836163|33836168": "2026-12-20T15:10:20+00:00",
-    "33836163|33836169": "2026-12-20T15:10:06+00:00",
-    "33836179|33836180": "2026-12-20T20:10:43+00:00",
+    "33836163|33836164": "2026-12-21T17:58:26+00:00",
+    "33836163|33836165": "2026-12-21T17:58:37+00:00",
+    "33836163|33836166": "2026-12-21T18:13:49+00:00",
+    "33836163|33836167": "2026-12-21T18:14:00+00:00",
+    "33836163|33836168": "2026-12-21T18:14:22+00:00",
+    "33836163|33836169": "2026-12-21T18:14:11+00:00",
+    "33836179|33836180": "2026-12-21T18:29:40+00:00",
     "33836181|33836182": "2026-12-21T06:05:24+00:00",
     "33836181|33836183": "2026-12-21T06:05:35+00:00",
     "33836181|33836184": "2026-12-21T06:05:46+00:00",
