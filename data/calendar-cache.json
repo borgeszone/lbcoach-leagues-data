@@ -6175,12 +6175,6 @@
           "venue": "Pabellon Mpal. de Picassent (POL)"
         },
         {
-          "away": "Catgas Energía Santa Coloma",
-          "date": "2027-01-09",
-          "home": "Club Deportivo Sporting la Nucía",
-          "venue": "Pavelló Municipal Camilo Cano (T)"
-        },
-        {
           "away": "Covisa Manresa",
           "date": "2027-01-09",
           "home": "Canet F.S.",
@@ -6209,6 +6203,12 @@
           "date": "2027-01-09T12:30:00",
           "home": "Ye Faky F.S.",
           "venue": "Pabellon Mpal. de Cocentaina (POL)"
+        },
+        {
+          "away": "Catgas Energía Santa Coloma",
+          "date": "2027-01-09T13:00:00",
+          "home": "Club Deportivo Sporting la Nucía",
+          "venue": "Pavelló Municipal Camilo Cano (T)"
         }
       ],
       "16": [
@@ -6279,11 +6279,6 @@
           "venue": "Campus DiagonalNord Edifici PE (T)"
         },
         {
-          "away": "Club Deportivo Sporting la Nucía",
-          "date": "2027-01-23",
-          "home": "A.E. Llevant De Manacor Futsal \"A\""
-        },
-        {
           "away": "F.S. Picassent",
           "date": "2027-01-23",
           "home": "Covisa Manresa",
@@ -6299,6 +6294,12 @@
           "away": "Illes Balears Palma Futsal",
           "date": "2027-01-23",
           "home": "Sant Joan Despí CFS Cumsa"
+        },
+        {
+          "away": "Club Deportivo Sporting la Nucía",
+          "date": "2027-01-23T13:00:00",
+          "home": "A.E. Llevant De Manacor Futsal \"A\"",
+          "venue": "P.M. Miguel Angel Nadal (POL)"
         },
         {
           "away": "Ye Faky F.S.",
@@ -10594,12 +10595,6 @@
           "venue": "P.M. Carlos García (POL)"
         },
         {
-          "away": "Imperio Los Rosales",
-          "date": "2027-01-09",
-          "home": "Oleoinnova Mengibar FS",
-          "venue": "P.M. Sebastián Moya Lorca (POL)"
-        },
-        {
           "away": "Jimbee Cartagena Futbol Sala",
           "date": "2027-01-09",
           "home": "Crevillent Futsal Starts \"A\""
@@ -10631,6 +10626,12 @@
           "date": "2027-01-09T16:00:00",
           "home": "Melilla Ciudad del Deporte Nueva Era",
           "venue": "Pabellón Guillermo García Pezzi (PIS)"
+        },
+        {
+          "away": "Imperio Los Rosales",
+          "date": "2027-01-09T16:15:00",
+          "home": "Oleoinnova Mengibar FS",
+          "venue": "P.M. Sebastián Moya Lorca (POL)"
         }
       ],
       "16": [
@@ -12082,11 +12083,6 @@
       ],
       "16": [
         {
-          "away": "Melilla Ciudad del Deporte Torreblanca C. F.",
-          "date": "2027-01-16",
-          "home": "Estrela Revoltosa Verín FSF"
-        },
-        {
           "away": "ARRIVA AD Alcorcón FSF",
           "date": "2027-01-16",
           "home": "C.D. Guadalcacín F.S."
@@ -12126,6 +12122,12 @@
           "date": "2027-01-16T19:00:00",
           "home": "Wanapix Aldelis InterSala 10 Zaragoza",
           "venue": "C.D.M. La Granja (T)"
+        },
+        {
+          "away": "Melilla Ciudad del Deporte Torreblanca C. F.",
+          "date": "2027-01-17T19:00:00",
+          "home": "Estrela Revoltosa Verín FSF",
+          "venue": "Pabellón Municipal de Verín (PIS)"
         }
       ],
       "17": [
@@ -19023,13 +19025,13 @@
   "_fetched": {
     "33836159|33892849": "2026-12-22T02:29:03+00:00",
     "33836159|33892850": "2026-12-22T02:29:08+00:00",
-    "33836163|33836164": "2026-12-21T17:58:26+00:00",
-    "33836163|33836165": "2026-12-21T17:58:37+00:00",
-    "33836163|33836166": "2026-12-21T18:13:49+00:00",
-    "33836163|33836167": "2026-12-21T18:14:00+00:00",
-    "33836163|33836168": "2026-12-21T18:14:22+00:00",
-    "33836163|33836169": "2026-12-21T18:14:11+00:00",
-    "33836179|33836180": "2026-12-21T18:29:40+00:00",
+    "33836163|33836164": "2026-12-22T19:25:02+00:00",
+    "33836163|33836165": "2026-12-22T19:25:14+00:00",
+    "33836163|33836166": "2026-12-22T19:40:27+00:00",
+    "33836163|33836167": "2026-12-22T19:40:39+00:00",
+    "33836163|33836168": "2026-12-22T19:41:02+00:00",
+    "33836163|33836169": "2026-12-22T19:40:50+00:00",
+    "33836179|33836180": "2026-12-22T19:56:21+00:00",
     "33836181|33836182": "2026-12-22T02:28:29+00:00",
     "33836181|33836183": "2026-12-22T02:28:40+00:00",
     "33836181|33836184": "2026-12-22T02:28:51+00:00",
