@@ -2270,7 +2270,7 @@
         },
         {
           "away": "Noia Portus Apostoli",
-          "date": "2027-01-09T18:45:00",
+          "date": "2027-01-09T19:00:00",
           "home": "Barça",
           "venue": "Palau Blaugrana (T)"
         },
@@ -2697,128 +2697,151 @@
       ],
       "5": [
         {
-          "away": "Barça",
-          "date": "2027-02-06",
-          "home": "Córdoba Patrimonio De La Humanidad"
-        },
-        {
-          "away": "ElPozo Murcia Costa Cálida",
-          "date": "2027-02-06",
-          "home": "Sur Seeds El Ejido F.S."
-        },
-        {
-          "away": "Jimbee Cartagena Costa Cálida",
-          "date": "2027-02-06",
-          "home": "Catgas Energía Santa Coloma"
-        },
-        {
-          "away": "Jaen Paraiso Interior F.S.",
-          "date": "2027-02-06",
-          "home": "Inter JP Financial"
-        },
-        {
-          "away": "Noia Portus Apostoli",
-          "date": "2027-02-06",
-          "home": "Quesos El Hidalgo Manzanares F.S."
-        },
-        {
           "away": "Illes Balears Palma Futsal",
-          "date": "2027-02-06",
-          "home": "O Parrulo Ferrol F.S."
+          "date": "2027-02-06T13:00:00",
+          "home": "O Parrulo Ferrol F.S.",
+          "venue": "P.M. A'Malata (POL)"
         },
         {
           "away": "CD Xota FS",
-          "date": "2027-02-06",
-          "home": "Servigroup Peñiscola FS"
+          "date": "2027-02-06T17:00:00",
+          "home": "Servigroup Peñiscola FS",
+          "venue": "Pabellon Mpal. de Peñiscola (POL)"
+        },
+        {
+          "away": "Jaen Paraiso Interior F.S.",
+          "date": "2027-02-06T18:45:00",
+          "home": "Inter JP Financial",
+          "venue": "Pab. Jorge Garbajosa (POL)"
+        },
+        {
+          "away": "Jimbee Cartagena Costa Cálida",
+          "date": "2027-02-06T20:30:00",
+          "home": "Catgas Energía Santa Coloma",
+          "venue": "Pab. Mun. de Santa Coloma (POL)"
         },
         {
           "away": "Viña Albali Valdepeñas",
-          "date": "2027-02-06",
-          "home": "Wanapix"
+          "date": "2027-02-07T12:30:00",
+          "home": "Wanapix",
+          "venue": "Pab. Siglo XXI (POL)"
+        },
+        {
+          "away": "Noia Portus Apostoli",
+          "date": "2027-02-07T17:00:00",
+          "home": "Quesos El Hidalgo Manzanares F.S.",
+          "venue": "Pabellón Manzanares Arenas"
+        },
+        {
+          "away": "Barça",
+          "date": "2027-03-23T20:30:00",
+          "home": "Córdoba Patrimonio De La Humanidad",
+          "venue": "P.M.D. Vista Alegre (POL)"
+        },
+        {
+          "away": "ElPozo Murcia Costa Cálida",
+          "date": "2027-03-24T20:30:00",
+          "home": "Sur Seeds El Ejido F.S.",
+          "venue": "P.M. de El Ejido (POL)"
         }
       ],
       "6": [
         {
-          "away": "Sur Seeds El Ejido F.S.",
-          "date": "2027-02-13",
-          "home": "Barça"
-        },
-        {
-          "away": "O Parrulo Ferrol F.S.",
-          "date": "2027-02-13",
-          "home": "Jimbee Cartagena Costa Cálida"
-        },
-        {
-          "away": "Jaen Paraiso Interior F.S.",
-          "date": "2027-02-13",
-          "home": "Noia Portus Apostoli"
-        },
-        {
           "away": "Catgas Energía Santa Coloma",
-          "date": "2027-02-13",
-          "home": "CD Xota FS"
+          "date": "2027-02-12T19:30:00",
+          "home": "CD Xota FS",
+          "venue": "Pab. Anaitasuna (POL)"
         },
         {
-          "away": "Córdoba Patrimonio De La Humanidad",
-          "date": "2027-02-13",
-          "home": "Illes Balears Palma Futsal"
-        },
-        {
-          "away": "Wanapix",
-          "date": "2027-02-13",
-          "home": "Servigroup Peñiscola FS"
+          "away": "Sur Seeds El Ejido F.S.",
+          "date": "2027-02-12T21:15:00",
+          "home": "Barça",
+          "venue": "Palau Blaugrana (T)"
         },
         {
           "away": "Inter JP Financial",
-          "date": "2027-02-13",
-          "home": "ElPozo Murcia Costa Cálida"
+          "date": "2027-02-13T13:00:00",
+          "home": "ElPozo Murcia Costa Cálida",
+          "venue": "Palacio de los Deportes de Murcia (POL)"
+        },
+        {
+          "away": "Córdoba Patrimonio De La Humanidad",
+          "date": "2027-02-13T17:00:00",
+          "home": "Illes Balears Palma Futsal",
+          "venue": "Pab. Son Moix (POL)"
         },
         {
           "away": "Quesos El Hidalgo Manzanares F.S.",
-          "date": "2027-02-13",
-          "home": "Viña Albali Valdepeñas"
+          "date": "2027-02-13T18:45:00",
+          "home": "Viña Albali Valdepeñas",
+          "venue": "P.C.D.Virgen de la Cabeza (T)"
+        },
+        {
+          "away": "O Parrulo Ferrol F.S.",
+          "date": "2027-02-13T20:30:00",
+          "home": "Jimbee Cartagena Costa Cálida",
+          "venue": "Palacio de los Deportes de Cartagena (POL)"
+        },
+        {
+          "away": "Jaen Paraiso Interior F.S.",
+          "date": "2027-02-14T12:30:00",
+          "home": "Noia Portus Apostoli",
+          "venue": "Pab. Agustín Mouris (POL)"
+        },
+        {
+          "away": "Wanapix",
+          "date": "2027-02-14T17:00:00",
+          "home": "Servigroup Peñiscola FS",
+          "venue": "Pabellon Mpal. de Peñiscola (POL)"
         }
       ],
       "7": [
         {
-          "away": "Viña Albali Valdepeñas",
-          "date": "2027-02-20",
-          "home": "Córdoba Patrimonio De La Humanidad"
+          "away": "Servigroup Peñiscola FS",
+          "date": "2027-02-19T20:30:00",
+          "home": "Catgas Energía Santa Coloma",
+          "venue": "Pab. Mun. de Santa Coloma (POL)"
         },
         {
           "away": "Noia Portus Apostoli",
-          "date": "2027-02-20",
-          "home": "Sur Seeds El Ejido F.S."
-        },
-        {
-          "away": "Servigroup Peñiscola FS",
-          "date": "2027-02-20",
-          "home": "Catgas Energía Santa Coloma"
+          "date": "2027-02-20T12:30:00",
+          "home": "Sur Seeds El Ejido F.S.",
+          "venue": "P.M. de El Ejido (POL)"
         },
         {
           "away": "Jimbee Cartagena Costa Cálida",
-          "date": "2027-02-20",
-          "home": "Inter JP Financial"
+          "date": "2027-02-20T13:30:00",
+          "home": "Inter JP Financial",
+          "venue": "Pab. Jorge Garbajosa (POL)"
         },
         {
           "away": "CD Xota FS",
-          "date": "2027-02-20",
-          "home": "Jaen Paraiso Interior F.S."
+          "date": "2027-02-20T17:00:00",
+          "home": "Jaen Paraiso Interior F.S.",
+          "venue": "P.D. Olivo Arena (T)"
         },
         {
           "away": "O Parrulo Ferrol F.S.",
-          "date": "2027-02-20",
-          "home": "Quesos El Hidalgo Manzanares F.S."
+          "date": "2027-02-20T18:45:00",
+          "home": "Quesos El Hidalgo Manzanares F.S.",
+          "venue": "Pabellón Manzanares Arenas"
         },
         {
-          "away": "Illes Balears Palma Futsal",
-          "date": "2027-02-20",
-          "home": "ElPozo Murcia Costa Cálida"
+          "away": "Viña Albali Valdepeñas",
+          "date": "2027-02-20T20:30:00",
+          "home": "Córdoba Patrimonio De La Humanidad",
+          "venue": "P.M.D. Vista Alegre (POL)"
         },
         {
           "away": "Barça",
-          "date": "2027-02-20",
-          "home": "Wanapix"
+          "date": "2027-04-04T20:30:00",
+          "home": "Wanapix",
+          "venue": "Pab. Siglo XXI (POL)"
+        },
+        {
+          "away": "Illes Balears Palma Futsal",
+          "date": "2027-04-07T20:30:00",
+          "home": "ElPozo Murcia Costa Cálida"
         }
       ],
       "8": [
@@ -13512,7 +13535,7 @@
           "away": "ENCE Marín Futsal",
           "date": "2027-01-09T17:00:00",
           "home": "C.D. Segosala",
-          "venue": "Polideportivo Arroyo De La Vega (PIS)"
+          "venue": "P.P. La Flecha (T)"
         },
         {
           "away": "Bembrive",
@@ -19023,8 +19046,8 @@
   },
   "_comment": "Cache persistente del calendario auto-generada por scrapers.calendar_cache. NO editar a mano. Las claves planas son actaUrls por partido; la seccion _calendars guarda las jornadas enteras tal y como las devolvio la PNFG. Cada run fusiona lo fresco con esta cache para que un rate-limit no borre datos que ya teniamos. Si una entrada deja de ser valida, borrala y la proxima ejecucion la volvera a resolver. Las claves llevan dentro el codigo de competicion, que cambia cada temporada, asi que las entradas de temporadas pasadas quedan inertes (no se podan solas).",
   "_fetched": {
-    "33836159|33892849": "2026-12-22T02:29:03+00:00",
-    "33836159|33892850": "2026-12-22T02:29:08+00:00",
+    "33836159|33892849": "2026-12-23T01:04:38+00:00",
+    "33836159|33892850": "2026-12-23T01:04:44+00:00",
     "33836163|33836164": "2026-12-22T19:25:02+00:00",
     "33836163|33836165": "2026-12-22T19:25:14+00:00",
     "33836163|33836166": "2026-12-22T19:40:27+00:00",
@@ -19032,9 +19055,9 @@
     "33836163|33836168": "2026-12-22T19:41:02+00:00",
     "33836163|33836169": "2026-12-22T19:40:50+00:00",
     "33836179|33836180": "2026-12-22T19:56:21+00:00",
-    "33836181|33836182": "2026-12-22T02:28:29+00:00",
-    "33836181|33836183": "2026-12-22T02:28:40+00:00",
-    "33836181|33836184": "2026-12-22T02:28:51+00:00",
-    "33918407|33918408": "2026-12-22T02:12:00+00:00"
+    "33836181|33836182": "2026-12-23T00:49:05+00:00",
+    "33836181|33836183": "2026-12-23T01:04:17+00:00",
+    "33836181|33836184": "2026-12-23T01:04:27+00:00",
+    "33918407|33918408": "2026-12-23T01:04:55+00:00"
   }
 }
