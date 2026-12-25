@@ -3232,15 +3232,15 @@
       ],
       "15": [
         {
+          "away": "Grupo FORMA-T Vilalba F.S.",
+          "date": "2027-01-08T21:30:00",
+          "home": "S.D. Xove F.S.",
+          "venue": "Pabellón Municipal de Xove (POL)"
+        },
+        {
           "away": "C.D. Tierno Galván",
           "date": "2027-01-09",
           "home": "5 Coruña F.S."
-        },
-        {
-          "away": "Grupo FORMA-T Vilalba F.S.",
-          "date": "2027-01-09",
-          "home": "S.D. Xove F.S.",
-          "venue": "Pabellón Centro Cívico (PIS)"
         },
         {
           "away": "O Esteo F.S.",
@@ -3261,12 +3261,6 @@
           "venue": "Pabellón Municipal de Deportes de Pontevedra (PIS)"
         },
         {
-          "away": "ADC Lugo Sala",
-          "date": "2027-01-09T18:00:00",
-          "home": "CD Albense FS",
-          "venue": "P.M. Alba de Tormes (POL)"
-        },
-        {
           "away": "Caja Rural River Sala Zamora",
           "date": "2027-01-09T18:00:00",
           "home": "Racing de Mieres",
@@ -3277,6 +3271,12 @@
           "date": "2027-01-09T18:00:00",
           "home": "C.D. Composala",
           "venue": "Pabellón Santa Isabel (POL)"
+        },
+        {
+          "away": "ADC Lugo Sala",
+          "date": "2027-01-10T12:00:00",
+          "home": "CD Albense FS",
+          "venue": "P.M. Alba de Tormes (POL)"
         }
       ],
       "16": [
@@ -17875,6 +17875,12 @@
           "home": "Ribera Navarra FS"
         },
         {
+          "away": "Unión África Ceutí \"A\"",
+          "date": "2027-01-09T12:00:00",
+          "home": "C.D. Leganés F.S.",
+          "venue": "Pab. La Fortuna (POL)"
+        },
+        {
           "away": "Avanza Jaén Paraíso Interior",
           "date": "2027-01-09T16:30:00",
           "home": "C.D. Melistar",
@@ -17909,12 +17915,6 @@
           "date": "2027-01-09T18:45:00",
           "home": "Barça Atlètic",
           "venue": "Ciutat Esportiva Pabellón Futsal (PIS)"
-        },
-        {
-          "away": "Unión África Ceutí \"A\"",
-          "date": "2027-01-09T19:30:00",
-          "home": "C.D. Leganés F.S.",
-          "venue": "Pab. La Fortuna (POL)"
         }
       ],
       "16": [
@@ -17973,6 +17973,12 @@
           "home": "Ribera Navarra FS"
         },
         {
+          "away": "MRB FS Mostoles",
+          "date": "2027-01-23T16:30:00",
+          "home": "Sala 5 Martorell MCD Grup",
+          "venue": "P.M. de Martorell (POL)"
+        },
+        {
           "away": "Avanza Jaén Paraíso Interior",
           "date": "2027-01-23T17:00:00",
           "home": "Barça Atlètic",
@@ -17983,12 +17989,6 @@
           "date": "2027-01-23T18:30:00",
           "home": "Family Cash Alzira F.S.",
           "venue": "Palau D?Esports de Alzira (T)"
-        },
-        {
-          "away": "MRB FS Mostoles",
-          "date": "2027-01-23T18:30:00",
-          "home": "Sala 5 Martorell MCD Grup",
-          "venue": "P.M. de Martorell (POL)"
         },
         {
           "away": "Xerez Toyota Nimauto",
@@ -19048,18 +19048,18 @@
   },
   "_comment": "Cache persistente del calendario auto-generada por scrapers.calendar_cache. NO editar a mano. Las claves planas son actaUrls por partido; la seccion _calendars guarda las jornadas enteras tal y como las devolvio la PNFG. Cada run fusiona lo fresco con esta cache para que un rate-limit no borre datos que ya teniamos. Si una entrada deja de ser valida, borrala y la proxima ejecucion la volvera a resolver. Las claves llevan dentro el codigo de competicion, que cambia cada temporada, asi que las entradas de temporadas pasadas quedan inertes (no se podan solas).",
   "_fetched": {
-    "33836159|33892849": "2026-12-24T00:43:11+00:00",
-    "33836159|33892850": "2026-12-24T00:43:17+00:00",
-    "33836163|33836164": "2026-12-24T00:58:46+00:00",
-    "33836163|33836165": "2026-12-24T00:58:58+00:00",
+    "33836159|33892849": "2026-12-25T11:52:27+00:00",
+    "33836159|33892850": "2026-12-25T11:52:33+00:00",
+    "33836163|33836164": "2026-12-25T12:08:08+00:00",
+    "33836163|33836165": "2026-12-25T12:08:19+00:00",
     "33836163|33836166": "2026-12-24T11:38:10+00:00",
     "33836163|33836167": "2026-12-24T11:38:21+00:00",
     "33836163|33836168": "2026-12-24T11:53:44+00:00",
     "33836163|33836169": "2026-12-24T11:53:33+00:00",
     "33836179|33836180": "2026-12-24T00:27:26+00:00",
-    "33836181|33836182": "2026-12-24T00:27:37+00:00",
-    "33836181|33836183": "2026-12-24T00:42:49+00:00",
-    "33836181|33836184": "2026-12-24T00:43:00+00:00",
-    "33918407|33918408": "2026-12-24T00:43:28+00:00"
+    "33836181|33836182": "2026-12-25T11:36:53+00:00",
+    "33836181|33836183": "2026-12-25T11:37:05+00:00",
+    "33836181|33836184": "2026-12-25T11:52:16+00:00",
+    "33918407|33918408": "2026-12-25T11:52:44+00:00"
   }
 }
