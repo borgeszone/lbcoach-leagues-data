@@ -6200,12 +6200,6 @@
           "venue": "Pabellon Mpal. de Picassent (POL)"
         },
         {
-          "away": "Covisa Manresa",
-          "date": "2027-01-09",
-          "home": "Canet F.S.",
-          "venue": "Pab. Mun. D'Esports (POL)"
-        },
-        {
           "away": "A.E. Llevant De Manacor Futsal \"A\"",
           "date": "2027-01-09",
           "home": "C.F.S. Futsal IBI - Juypal Hogar",
@@ -6234,6 +6228,12 @@
           "date": "2027-01-09T13:00:00",
           "home": "Club Deportivo Sporting la Nucía",
           "venue": "Pavelló Municipal Camilo Cano (T)"
+        },
+        {
+          "away": "Covisa Manresa",
+          "date": "2027-01-09T18:00:00",
+          "home": "Canet F.S.",
+          "venue": "Pab. Mun. D'Esports (POL)"
         }
       ],
       "16": [
@@ -6242,12 +6242,6 @@
           "date": "2027-01-16",
           "home": "C. Natacio Sabadell",
           "venue": "P.M. del Nord (POL)"
-        },
-        {
-          "away": "A.E. Llevant De Manacor Futsal \"A\"",
-          "date": "2027-01-16",
-          "home": "Canet F.S.",
-          "venue": "Pab. Mun. D'Esports (POL)"
         },
         {
           "away": "Covisa Manresa",
@@ -6277,6 +6271,12 @@
           "date": "2027-01-16T18:00:00",
           "home": "C.F.S. Futsal IBI - Juypal Hogar",
           "venue": "Pabellon Rubén Plaza (POL)"
+        },
+        {
+          "away": "A.E. Llevant De Manacor Futsal \"A\"",
+          "date": "2027-01-16T18:00:00",
+          "home": "Canet F.S.",
+          "venue": "Pab. Mun. D'Esports (POL)"
         },
         {
           "away": "Sant Joan Despí CFS Cumsa",
@@ -6341,12 +6341,6 @@
           "venue": "Pabellon Rubén Plaza (POL)"
         },
         {
-          "away": "Hospitalet Bellsport F.S.",
-          "date": "2027-01-30",
-          "home": "Canet F.S.",
-          "venue": "Pab. Mun. D'Esports (POL)"
-        },
-        {
           "away": "Les Corts EF \"A\"",
           "date": "2027-01-30",
           "home": "Club Deportivo Sporting la Nucía",
@@ -6373,6 +6367,12 @@
           "date": "2027-01-30T16:00:00",
           "home": "Illes Balears Palma Futsal",
           "venue": "Pab. Borja Moll (Polig de Levante) (PIS)"
+        },
+        {
+          "away": "Hospitalet Bellsport F.S.",
+          "date": "2027-01-30T18:00:00",
+          "home": "Canet F.S.",
+          "venue": "Pab. Mun. D'Esports (POL)"
         },
         {
           "away": "Catgas Energía Santa Coloma",
@@ -6481,12 +6481,6 @@
       ],
       "20": [
         {
-          "away": "C.F.S. Futsal IBI - Juypal Hogar",
-          "date": "2027-02-13",
-          "home": "Canet F.S.",
-          "venue": "Pab. Mun. D'Esports (POL)"
-        },
-        {
           "away": "C. Natacio Sabadell",
           "date": "2027-02-13",
           "home": "Club Deportivo Sporting la Nucía",
@@ -6519,6 +6513,12 @@
           "date": "2027-02-13T16:00:00",
           "home": "Col. Santo Ángel/Ccr-Baixsud de Castelldefels A",
           "venue": "Pab. Can Roca (POL)"
+        },
+        {
+          "away": "C.F.S. Futsal IBI - Juypal Hogar",
+          "date": "2027-02-13T18:00:00",
+          "home": "Canet F.S.",
+          "venue": "Pab. Mun. D'Esports (POL)"
         },
         {
           "away": "A.E. Llevant De Manacor Futsal \"A\"",
@@ -6630,12 +6630,6 @@
           "home": "Nunsys El Pilar"
         },
         {
-          "away": "F.S. Picassent",
-          "date": "2027-03-06",
-          "home": "Canet F.S.",
-          "venue": "Pab. Mun. D'Esports (POL)"
-        },
-        {
           "away": "F.S. Ripollet \"A\"",
           "date": "2027-03-06",
           "home": "C.F.S. Futsal IBI - Juypal Hogar",
@@ -6669,6 +6663,12 @@
           "date": "2027-03-06",
           "home": "Covisa Manresa",
           "venue": "Pab. Mun. El Pujolet (PIS)"
+        },
+        {
+          "away": "F.S. Picassent",
+          "date": "2027-03-06T18:00:00",
+          "home": "Canet F.S.",
+          "venue": "Pab. Mun. D'Esports (POL)"
         }
       ],
       "24": [
@@ -6732,12 +6732,6 @@
           "venue": "Pavelló Municipal Camilo Cano (T)"
         },
         {
-          "away": "Ye Faky F.S.",
-          "date": "2027-04-03",
-          "home": "Canet F.S.",
-          "venue": "Pab. Mun. D'Esports (POL)"
-        },
-        {
           "away": "Illes Balears Palma Futsal",
           "date": "2027-04-03",
           "home": "C.F.S. Futsal IBI - Juypal Hogar",
@@ -6765,6 +6759,12 @@
           "away": "Covisa Manresa",
           "date": "2027-04-03",
           "home": "A.E. Llevant De Manacor Futsal \"A\""
+        },
+        {
+          "away": "Ye Faky F.S.",
+          "date": "2027-04-03T18:00:00",
+          "home": "Canet F.S.",
+          "venue": "Pab. Mun. D'Esports (POL)"
         }
       ],
       "26": [
@@ -6833,12 +6833,6 @@
           "venue": "Pavelló Municipal Camilo Cano (T)"
         },
         {
-          "away": "Sant Joan Despí CFS Cumsa",
-          "date": "2027-04-17",
-          "home": "Canet F.S.",
-          "venue": "Pab. Mun. D'Esports (POL)"
-        },
-        {
           "away": "Col. Santo Ángel/Ccr-Baixsud de Castelldefels A",
           "date": "2027-04-17",
           "home": "C.F.S. Futsal IBI - Juypal Hogar",
@@ -6861,6 +6855,12 @@
           "date": "2027-04-17",
           "home": "Les Corts EF \"A\"",
           "venue": "Campus DiagonalNord Edifici PE (T)"
+        },
+        {
+          "away": "Sant Joan Despí CFS Cumsa",
+          "date": "2027-04-17T18:00:00",
+          "home": "Canet F.S.",
+          "venue": "Pab. Mun. D'Esports (POL)"
         }
       ],
       "28": [
@@ -6930,12 +6930,6 @@
           "venue": "Pavelló Municipal Camilo Cano (T)"
         },
         {
-          "away": "Catgas Energía Santa Coloma",
-          "date": "2027-05-01",
-          "home": "Canet F.S.",
-          "venue": "Pab. Mun. D'Esports (POL)"
-        },
-        {
           "away": "Covisa Manresa",
           "date": "2027-05-01",
           "home": "C.F.S. Futsal IBI - Juypal Hogar",
@@ -6958,6 +6952,12 @@
           "date": "2027-05-01T18:00:00",
           "home": "Ye Faky F.S.",
           "venue": "Pabellon Mpal. de Cocentaina (POL)"
+        },
+        {
+          "away": "Catgas Energía Santa Coloma",
+          "date": "2027-05-01T18:00:00",
+          "home": "Canet F.S.",
+          "venue": "Pab. Mun. D'Esports (POL)"
         }
       ],
       "3": [
@@ -18032,16 +18032,16 @@
           "venue": "P.M. Teresa Mª Roca (POL)"
         },
         {
-          "away": "Entrerrios Automatización",
-          "date": "2027-01-30",
-          "home": "ElPozo Ciudad de Murcia",
-          "venue": "Palacio de los Deportes (POL)"
-        },
-        {
           "away": "C.D. Melistar",
           "date": "2027-01-30",
           "home": "Xerez Toyota Nimauto",
           "venue": "Pab.Jose Mª Ruiz Mateos (HA)"
+        },
+        {
+          "away": "Entrerrios Automatización",
+          "date": "2027-01-30T17:00:00",
+          "home": "ElPozo Ciudad de Murcia",
+          "venue": "Palacio de los Deportes (POL)"
         },
         {
           "away": "Barça Atlètic",
@@ -19053,16 +19053,16 @@
   "_fetched": {
     "33836159|33892849": "2026-12-26T14:56:44+00:00",
     "33836159|33892850": "2026-12-26T14:56:50+00:00",
-    "33836163|33836164": "2026-12-26T15:12:24+00:00",
-    "33836163|33836165": "2026-12-26T15:12:35+00:00",
-    "33836163|33836166": "2026-12-26T15:27:52+00:00",
-    "33836163|33836167": "2026-12-26T15:28:03+00:00",
-    "33836163|33836168": "2026-12-26T20:12:05+00:00",
-    "33836163|33836169": "2026-12-26T15:28:14+00:00",
+    "33836163|33836164": "2026-12-27T20:58:56+00:00",
+    "33836163|33836165": "2026-12-27T20:59:08+00:00",
+    "33836163|33836166": "2026-12-27T20:59:25+00:00",
+    "33836163|33836167": "2026-12-27T20:59:36+00:00",
+    "33836163|33836168": "2026-12-27T21:14:59+00:00",
+    "33836163|33836169": "2026-12-27T21:14:48+00:00",
     "33836179|33836180": "2026-12-26T20:27:24+00:00",
     "33836181|33836182": "2026-12-26T20:27:35+00:00",
     "33836181|33836183": "2026-12-26T20:27:46+00:00",
     "33836181|33836184": "2026-12-26T20:27:58+00:00",
-    "33918407|33918408": "2026-12-26T15:12:01+00:00"
+    "33918407|33918408": "2026-12-27T20:43:38+00:00"
   }
 }
