@@ -3269,16 +3269,16 @@
           "venue": "Pabellón Municipal de Deportes de Pontevedra (PIS)"
         },
         {
-          "away": "Caja Rural River Sala Zamora",
-          "date": "2027-01-09T18:00:00",
-          "home": "Racing de Mieres",
-          "venue": "Polideportivo Sur Mieres (T)"
-        },
-        {
           "away": "Noia Portus Apostoli",
           "date": "2027-01-09T18:00:00",
           "home": "C.D. Composala",
           "venue": "Pabellón Santa Isabel (POL)"
+        },
+        {
+          "away": "Caja Rural River Sala Zamora",
+          "date": "2027-01-09T18:15:00",
+          "home": "Racing de Mieres",
+          "venue": "Polideportivo Sur Mieres (T)"
         },
         {
           "away": "ADC Lugo Sala",
@@ -4730,12 +4730,6 @@
           "venue": "C.D.M. La Granja (T)"
         },
         {
-          "away": "Sala Quinto CD",
-          "date": "2027-01-09",
-          "home": "CDF Zierbena",
-          "venue": "P.M. de Ziérbena (PIS)"
-        },
-        {
           "away": "Mondrate C.D.",
           "date": "2027-01-09T17:00:00",
           "home": "C.D.Ibararte",
@@ -4764,6 +4758,12 @@
           "date": "2027-01-09T19:30:00",
           "home": "A.D. Rioja Sala",
           "venue": "Pabellón Municipal Valdegastea (PIS)"
+        },
+        {
+          "away": "Sala Quinto CD",
+          "date": "2027-01-10T12:00:00",
+          "home": "CDF Zierbena",
+          "venue": "P.M. de Ziérbena (PIS)"
         }
       ],
       "16": [
@@ -6208,12 +6208,6 @@
           "venue": "Pabellon Mpal. de Picassent (POL)"
         },
         {
-          "away": "A.E. Llevant De Manacor Futsal \"A\"",
-          "date": "2027-01-09",
-          "home": "C.F.S. Futsal IBI - Juypal Hogar",
-          "venue": "Pabellon Rubén Plaza (POL)"
-        },
-        {
           "away": "Les Corts EF \"A\"",
           "date": "2027-01-09",
           "home": "C. Natacio Sabadell",
@@ -6236,6 +6230,12 @@
           "date": "2027-01-09T13:00:00",
           "home": "Club Deportivo Sporting la Nucía",
           "venue": "Pavelló Municipal Camilo Cano (T)"
+        },
+        {
+          "away": "A.E. Llevant De Manacor Futsal \"A\"",
+          "date": "2027-01-09T13:00:00",
+          "home": "C.F.S. Futsal IBI - Juypal Hogar",
+          "venue": "Pabellon Rubén Plaza (POL)"
         },
         {
           "away": "Covisa Manresa",
@@ -10644,17 +10644,6 @@
           "venue": "Pabellón José Antonio Segura (POL)"
         },
         {
-          "away": "Dos Hermanas F.S. C.D. \"A\"",
-          "date": "2027-01-09",
-          "home": "C.D. Malacitano Futsal"
-        },
-        {
-          "away": "Sima Granada FS",
-          "date": "2027-01-09",
-          "home": "C.D. Bujalance F.S. Beconet",
-          "venue": "P. José Pérez Pozuelo (T)"
-        },
-        {
           "away": "Joasan Construcciones CFS Pinatar \"B\"",
           "date": "2027-01-09T16:00:00",
           "home": "Melilla Ciudad del Deporte Nueva Era",
@@ -10665,6 +10654,18 @@
           "date": "2027-01-09T16:15:00",
           "home": "Oleoinnova Mengibar FS",
           "venue": "P.M. Sebastián Moya Lorca (POL)"
+        },
+        {
+          "away": "Sima Granada FS",
+          "date": "2027-01-09T18:00:00",
+          "home": "C.D. Bujalance F.S. Beconet",
+          "venue": "P. José Pérez Pozuelo (T)"
+        },
+        {
+          "away": "Dos Hermanas F.S. C.D. \"A\"",
+          "date": "2027-01-09T20:00:00",
+          "home": "C.D. Malacitano Futsal",
+          "venue": "P.M. Tiro de Pichón (POL)"
         }
       ],
       "16": [
@@ -19063,16 +19064,16 @@
   "_fetched": {
     "33836159|33892849": "2026-12-28T07:05:11+00:00",
     "33836159|33892850": "2026-12-28T07:05:23+00:00",
-    "33836163|33836164": "2026-12-27T20:58:56+00:00",
-    "33836163|33836165": "2026-12-27T20:59:08+00:00",
-    "33836163|33836166": "2026-12-27T20:59:25+00:00",
-    "33836163|33836167": "2026-12-27T20:59:36+00:00",
-    "33836163|33836168": "2026-12-27T21:14:59+00:00",
-    "33836163|33836169": "2026-12-27T21:14:48+00:00",
+    "33836163|33836164": "2026-12-28T19:09:38+00:00",
+    "33836163|33836165": "2026-12-28T19:09:49+00:00",
+    "33836163|33836166": "2026-12-28T19:25:01+00:00",
+    "33836163|33836167": "2026-12-28T19:25:13+00:00",
+    "33836163|33836168": "2026-12-28T19:25:35+00:00",
+    "33836163|33836169": "2026-12-28T19:25:24+00:00",
     "33836179|33836180": "2026-12-28T06:49:26+00:00",
     "33836181|33836182": "2026-12-28T06:49:37+00:00",
     "33836181|33836183": "2026-12-28T07:04:48+00:00",
     "33836181|33836184": "2026-12-28T07:05:00+00:00",
-    "33918407|33918408": "2026-12-27T20:43:38+00:00"
+    "33918407|33918408": "2026-12-28T19:41:43+00:00"
   }
 }
