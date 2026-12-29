@@ -15007,12 +15007,6 @@
           "home": "Entrerrios Automatización"
         },
         {
-          "away": "La Villa Móstoles",
-          "date": "2027-01-09",
-          "home": "CFS Autoescola Urgell Linyola",
-          "venue": "Pabellón Municipal del Linyola (PIS)"
-        },
-        {
           "away": "SolarMon-Les Glories 2014 CD La Concordia",
           "date": "2027-01-09",
           "home": "Club Deportivo Nou Turia FSF \"A\""
@@ -15030,16 +15024,22 @@
           "venue": "C.D.M. La Granja (T)"
         },
         {
-          "away": "C.D. Parque Col. Santa Ana",
-          "date": "2027-01-09T16:30:00",
-          "home": "Lainco Esportiu Rubi F.S.",
-          "venue": "La Llana (T)"
-        },
-        {
           "away": "AE Penya Esplugues Salvat Logística \"A\"",
           "date": "2027-01-09T17:00:00",
           "home": "Futsal Cartonajes Pans Mataró",
           "venue": "P.M. Teresa Mª Roca (POL)"
+        },
+        {
+          "away": "C.D. Parque Col. Santa Ana",
+          "date": "2027-01-09T17:15:00",
+          "home": "Lainco Esportiu Rubi F.S.",
+          "venue": "La Llana (T)"
+        },
+        {
+          "away": "La Villa Móstoles",
+          "date": "2027-01-09T20:00:00",
+          "home": "CFS Autoescola Urgell Linyola",
+          "venue": "Pabellón Municipal del Linyola (PIS)"
         }
       ],
       "16": [
@@ -19062,8 +19062,8 @@
   },
   "_comment": "Cache persistente del calendario auto-generada por scrapers.calendar_cache. NO editar a mano. Las claves planas son actaUrls por partido; la seccion _calendars guarda las jornadas enteras tal y como las devolvio la PNFG. Cada run fusiona lo fresco con esta cache para que un rate-limit no borre datos que ya teniamos. Si una entrada deja de ser valida, borrala y la proxima ejecucion la volvera a resolver. Las claves llevan dentro el codigo de competicion, que cambia cada temporada, asi que las entradas de temporadas pasadas quedan inertes (no se podan solas).",
   "_fetched": {
-    "33836159|33892849": "2026-12-28T07:05:11+00:00",
-    "33836159|33892850": "2026-12-28T07:05:23+00:00",
+    "33836159|33892849": "2026-12-29T12:57:00+00:00",
+    "33836159|33892850": "2026-12-29T12:57:05+00:00",
     "33836163|33836164": "2026-12-28T19:09:38+00:00",
     "33836163|33836165": "2026-12-28T19:09:49+00:00",
     "33836163|33836166": "2026-12-28T19:25:01+00:00",
@@ -19072,8 +19072,8 @@
     "33836163|33836169": "2026-12-28T19:25:24+00:00",
     "33836179|33836180": "2026-12-29T03:01:23+00:00",
     "33836181|33836182": "2026-12-29T03:01:34+00:00",
-    "33836181|33836183": "2026-12-28T07:04:48+00:00",
-    "33836181|33836184": "2026-12-28T07:05:00+00:00",
+    "33836181|33836183": "2026-12-29T12:41:36+00:00",
+    "33836181|33836184": "2026-12-29T12:41:48+00:00",
     "33918407|33918408": "2026-12-28T19:41:43+00:00"
   }
 }
