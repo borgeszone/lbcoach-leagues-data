@@ -3246,11 +3246,6 @@
           "venue": "Pabellón Municipal de Xove (POL)"
         },
         {
-          "away": "C.D. Tierno Galván",
-          "date": "2027-01-09",
-          "home": "5 Coruña F.S."
-        },
-        {
           "away": "O Esteo F.S.",
           "date": "2027-01-09",
           "home": "Caja Rural Atlético Benavente FS",
@@ -3279,6 +3274,12 @@
           "date": "2027-01-09T18:15:00",
           "home": "Racing de Mieres",
           "venue": "Polideportivo Sur Mieres (T)"
+        },
+        {
+          "away": "C.D. Tierno Galván",
+          "date": "2027-01-09T20:00:00",
+          "home": "5 Coruña F.S.",
+          "venue": "P.M. Novo Mesoiro (POL)"
         },
         {
           "away": "ADC Lugo Sala",
@@ -7669,27 +7670,21 @@
       ],
       "15": [
         {
+          "away": "Grupo López Bolaños F.S. \"A\"",
+          "date": "2027-01-08T21:30:00",
+          "home": "Club Union Deportiva Rena",
+          "venue": "P.M. de Rena (POL)"
+        },
+        {
           "away": "E.F.S. Ciudad de Torrejón -Redpiso Torrejón",
           "date": "2027-01-09",
           "home": "Colegio El Valle C.D."
-        },
-        {
-          "away": "Grupo López Bolaños F.S. \"A\"",
-          "date": "2027-01-09",
-          "home": "Club Union Deportiva Rena",
-          "venue": "P.M. de Rena (POL)"
         },
         {
           "away": "Naturpellet San Cristóbal",
           "date": "2027-01-09",
           "home": "Serbis AD Alcorcón FS",
           "venue": "P.M. Los Cantos (POL)"
-        },
-        {
-          "away": "CD Cobisa FS \"A\"",
-          "date": "2027-01-09",
-          "home": "Grupo Pulido C.D. Sierra San Vicente Fútbol Sala \"A\"",
-          "venue": "Polideportivo Municipal de Navahonda (PIS)"
         },
         {
           "away": "Soliss A.D. Bargas",
@@ -7702,6 +7697,12 @@
           "date": "2027-01-09T17:30:00",
           "home": "Entreparéntesis - Enertel FS Talavera",
           "venue": "Pab. Mun. 1º de Mayo (POL)"
+        },
+        {
+          "away": "CD Cobisa FS \"A\"",
+          "date": "2027-01-09T18:35:00",
+          "home": "Grupo Pulido C.D. Sierra San Vicente Fútbol Sala \"A\"",
+          "venue": "Polideportivo Municipal de Navahonda (PIS)"
         },
         {
           "away": "Athletic Club Móstoles",
@@ -10628,20 +10629,9 @@
           "venue": "P.M. Carlos García (POL)"
         },
         {
-          "away": "Jimbee Cartagena Futbol Sala",
-          "date": "2027-01-09",
-          "home": "Crevillent Futsal Starts \"A\""
-        },
-        {
           "away": "Cdb Salvatierra FS Construcciones Vianri",
           "date": "2027-01-09",
           "home": "Nawter Blanca FS"
-        },
-        {
-          "away": "CD Virgili Cádiz \"A\"",
-          "date": "2027-01-09",
-          "home": "C.D. Sporting FS Almería Biocampojoyma",
-          "venue": "Pabellón José Antonio Segura (POL)"
         },
         {
           "away": "Joasan Construcciones CFS Pinatar \"B\"",
@@ -10656,6 +10646,12 @@
           "venue": "P.M. Sebastián Moya Lorca (POL)"
         },
         {
+          "away": "Jimbee Cartagena Futbol Sala",
+          "date": "2027-01-09T18:00:00",
+          "home": "Crevillent Futsal Starts \"A\"",
+          "venue": "Pabellón ABRETS de Crevillente (PIS)"
+        },
+        {
           "away": "Sima Granada FS",
           "date": "2027-01-09T18:00:00",
           "home": "C.D. Bujalance F.S. Beconet",
@@ -10666,6 +10662,12 @@
           "date": "2027-01-09T20:00:00",
           "home": "C.D. Malacitano Futsal",
           "venue": "P.M. Tiro de Pichón (POL)"
+        },
+        {
+          "away": "CD Virgili Cádiz \"A\"",
+          "date": "2027-01-10T12:30:00",
+          "home": "C.D. Sporting FS Almería Biocampojoyma",
+          "venue": "Pabellón José Antonio Segura (POL)"
         }
       ],
       "16": [
@@ -18043,12 +18045,6 @@
           "venue": "P.M. Teresa Mª Roca (POL)"
         },
         {
-          "away": "C.D. Melistar",
-          "date": "2027-01-30",
-          "home": "Xerez Toyota Nimauto",
-          "venue": "Pab.Jose Mª Ruiz Mateos (HA)"
-        },
-        {
           "away": "Entrerrios Automatización",
           "date": "2027-01-30T17:00:00",
           "home": "ElPozo Ciudad de Murcia",
@@ -18064,6 +18060,12 @@
           "away": "Ribera Navarra FS",
           "date": "2027-01-30",
           "home": "MRB FS Mostoles"
+        },
+        {
+          "away": "C.D. Melistar",
+          "date": "2027-01-30T18:30:00",
+          "home": "Xerez Toyota Nimauto",
+          "venue": "Pab.Jose Mª Ruiz Mateos (HA)"
         },
         {
           "away": "Sala 5 Martorell MCD Grup",
@@ -19064,16 +19066,16 @@
   "_fetched": {
     "33836159|33892849": "2026-12-29T12:57:00+00:00",
     "33836159|33892850": "2026-12-29T12:57:05+00:00",
-    "33836163|33836164": "2026-12-28T19:09:38+00:00",
-    "33836163|33836165": "2026-12-28T19:09:49+00:00",
-    "33836163|33836166": "2026-12-28T19:25:01+00:00",
-    "33836163|33836167": "2026-12-28T19:25:13+00:00",
-    "33836163|33836168": "2026-12-28T19:25:35+00:00",
-    "33836163|33836169": "2026-12-28T19:25:24+00:00",
+    "33836163|33836164": "2026-12-29T22:32:10+00:00",
+    "33836163|33836165": "2026-12-29T22:32:21+00:00",
+    "33836163|33836166": "2026-12-29T22:32:38+00:00",
+    "33836163|33836167": "2026-12-29T22:32:49+00:00",
+    "33836163|33836168": "2026-12-29T22:48:11+00:00",
+    "33836163|33836169": "2026-12-29T22:48:00+00:00",
     "33836179|33836180": "2026-12-29T03:01:23+00:00",
     "33836181|33836182": "2026-12-29T03:01:34+00:00",
     "33836181|33836183": "2026-12-29T12:41:36+00:00",
     "33836181|33836184": "2026-12-29T12:41:48+00:00",
-    "33918407|33918408": "2026-12-28T19:41:43+00:00"
+    "33918407|33918408": "2026-12-29T22:16:52+00:00"
   }
 }
