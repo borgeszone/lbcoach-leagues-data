@@ -10624,17 +10624,6 @@
       ],
       "15": [
         {
-          "away": "GH Distribución Moral FS",
-          "date": "2027-01-09",
-          "home": "Flexliving Jumilla FS",
-          "venue": "P.M. Carlos García (POL)"
-        },
-        {
-          "away": "Cdb Salvatierra FS Construcciones Vianri",
-          "date": "2027-01-09",
-          "home": "Nawter Blanca FS"
-        },
-        {
           "away": "Joasan Construcciones CFS Pinatar \"B\"",
           "date": "2027-01-09T16:00:00",
           "home": "Melilla Ciudad del Deporte Nueva Era",
@@ -10647,6 +10636,12 @@
           "venue": "P.M. Sebastián Moya Lorca (POL)"
         },
         {
+          "away": "Cdb Salvatierra FS Construcciones Vianri",
+          "date": "2027-01-09T17:30:00",
+          "home": "Nawter Blanca FS",
+          "venue": "Pabellón Miguel Angel Cano Mellado (POL)"
+        },
+        {
           "away": "Jimbee Cartagena Futbol Sala",
           "date": "2027-01-09T18:00:00",
           "home": "Crevillent Futsal Starts \"A\"",
@@ -10657,6 +10652,12 @@
           "date": "2027-01-09T18:00:00",
           "home": "C.D. Bujalance F.S. Beconet",
           "venue": "P. José Pérez Pozuelo (T)"
+        },
+        {
+          "away": "GH Distribución Moral FS",
+          "date": "2027-01-09T19:00:00",
+          "home": "Flexliving Jumilla FS",
+          "venue": "P.M. Carlos García (POL)"
         },
         {
           "away": "Dos Hermanas F.S. C.D. \"A\"",
@@ -12377,11 +12378,6 @@
           "home": "AE Les Corts UBAE"
         },
         {
-          "away": "F.S.F. Castro Bloques Cando",
-          "date": "2027-02-20",
-          "home": "Rodiles F.S. \"A\""
-        },
-        {
           "away": "Estrela Revoltosa Verín FSF",
           "date": "2027-02-20",
           "home": "STV Roldán F.S"
@@ -12403,6 +12399,11 @@
           "date": "2027-02-20T18:30:00",
           "home": "C.D. Guadalcacín F.S.",
           "venue": "P.M.de Guadalcacín (POL)"
+        },
+        {
+          "away": "F.S.F. Castro Bloques Cando",
+          "date": "2027-02-20T19:00:00",
+          "home": "Rodiles F.S. \"A\""
         },
         {
           "away": "ARRIVA AD Alcorcón FSF",
@@ -13535,11 +13536,6 @@
           "venue": "Pab. de Esteiro (POL)"
         },
         {
-          "away": "U.D.C. Txantrea K.K.E.",
-          "date": "2027-01-09",
-          "home": "Club Deportivo Teidaya \"A\""
-        },
-        {
           "away": "CD Lacturale Orvina",
           "date": "2027-01-09T16:30:00",
           "home": "El Gaitero Rodiles FSF",
@@ -13574,6 +13570,12 @@
           "date": "2027-01-09T19:00:00",
           "home": "FC Meigas",
           "venue": "Pabellón De Bertamirans (PIS)"
+        },
+        {
+          "away": "U.D.C. Txantrea K.K.E.",
+          "date": "2027-01-09T20:00:00",
+          "home": "Club Deportivo Teidaya \"A\"",
+          "venue": "Pabellón Los Hinojeros"
         }
       ],
       "16": [
@@ -19075,10 +19077,10 @@
     "33836163|33836165": "2026-12-30T22:44:44+00:00",
     "33836163|33836166": "2026-12-30T22:44:55+00:00",
     "33836163|33836167": "2026-12-30T22:45:06+00:00",
-    "33836163|33836168": "2026-12-29T22:48:11+00:00",
-    "33836163|33836169": "2026-12-29T22:48:00+00:00",
-    "33836179|33836180": "2026-12-30T07:13:01+00:00",
-    "33836181|33836182": "2026-12-30T06:56:10+00:00",
+    "33836163|33836168": "2026-12-31T06:37:12+00:00",
+    "33836163|33836169": "2026-12-31T06:37:01+00:00",
+    "33836179|33836180": "2026-12-31T06:52:31+00:00",
+    "33836181|33836182": "2026-12-31T06:52:42+00:00",
     "33836181|33836183": "2026-12-30T22:13:31+00:00",
     "33836181|33836184": "2026-12-30T22:13:42+00:00",
     "33918407|33918408": "2026-12-30T22:29:10+00:00"
