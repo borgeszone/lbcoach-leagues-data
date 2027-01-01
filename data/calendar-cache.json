@@ -229,6 +229,14 @@
   "33836159|33892849|J14|servigrouppeniscolafs|quesoselhidalgomanzanaresfs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697116&NPcd_Pdf=1",
   "33836159|33892849|J14|vinaalbalivaldepenas|surseedselejidofs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697117&NPcd_Pdf=1",
   "33836159|33892849|J14|wanapix|illesbalearspalmafutsal": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697118&NPcd_Pdf=1",
+  "33836159|33892849|J15|catgasenergiasantacoloma|barca": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697121&NPcd_Pdf=1",
+  "33836159|33892849|J15|elpozomurciacostacalida|oparruloferrolfs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697126&NPcd_Pdf=1",
+  "33836159|33892849|J15|illesbalearspalmafutsal|jaenparaisointeriorfs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697125&NPcd_Pdf=1",
+  "33836159|33892849|J15|interjpfinancial|cordobapatrimoniodelahumanidad": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697122&NPcd_Pdf=1",
+  "33836159|33892849|J15|jimbeecartagenacostacalida|vinaalbalivaldepenas": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697119&NPcd_Pdf=1",
+  "33836159|33892849|J15|noiaportusapostoli|wanapix": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697124&NPcd_Pdf=1",
+  "33836159|33892849|J15|quesoselhidalgomanzanaresfs|cdxotafs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697123&NPcd_Pdf=1",
+  "33836159|33892849|J15|surseedselejidofs|servigrouppeniscolafs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697120&NPcd_Pdf=1",
   "33836159|33892849|J1|catgasenergiasantacoloma|illesbalearspalmafutsal": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697009&NPcd_Pdf=1",
   "33836159|33892849|J1|cdxotafs|jaenparaisointeriorfs": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697011&NPcd_Pdf=1",
   "33836159|33892849|J1|jimbeecartagenacostacalida|interjpfinancial": "https://resultados.rfef.es/pnfg/NPcd/NFG_CMP_Alineacion?cod_primaria=1000121&codacta=70697006&NPcd_Pdf=1",
@@ -12037,7 +12045,7 @@
         },
         {
           "away": "AE Les Corts UBAE",
-          "date": "2027-01-05T16:30:00",
+          "date": "2027-01-05T16:15:00",
           "home": "ARRIVA AD Alcorcón FSF",
           "venue": "P.M. Los Cantos (POL)"
         },
@@ -13531,12 +13539,6 @@
       ],
       "15": [
         {
-          "away": "At. Arnoia",
-          "date": "2027-01-09",
-          "home": "Valdetires Ferrol F.S.F.",
-          "venue": "Pab. de Esteiro (POL)"
-        },
-        {
           "away": "CD Lacturale Orvina",
           "date": "2027-01-09T16:30:00",
           "home": "El Gaitero Rodiles FSF",
@@ -13553,6 +13555,12 @@
           "date": "2027-01-09T17:30:00",
           "home": "A.D. Mioño FSF",
           "venue": "Pab. Peru Zaballa (POL)"
+        },
+        {
+          "away": "At. Arnoia",
+          "date": "2027-01-09T18:00:00",
+          "home": "Valdetires Ferrol F.S.F.",
+          "venue": "Pab. de Esteiro (POL)"
         },
         {
           "away": "C.D. Juventud del Círculo Católico",
@@ -15004,32 +15012,10 @@
       ],
       "15": [
         {
-          "away": "Feme Castellón C.F.S.",
-          "date": "2027-01-09",
-          "home": "Entrerrios Automatización"
-        },
-        {
-          "away": "SolarMon-Les Glories 2014 CD La Concordia",
-          "date": "2027-01-09",
-          "home": "Club Deportivo Nou Turia FSF \"A\""
-        },
-        {
-          "away": "Somriu Futbol Sala Ripollet",
-          "date": "2027-01-09",
-          "home": "AECS L Hospitalet",
-          "venue": "P.M. Sán Feliú (POL)"
-        },
-        {
           "away": "Club Deportivo San Pablo Ibiza",
           "date": "2027-01-09T16:00:00",
           "home": "Grupo Reciclarte Cesar Augusta",
           "venue": "C.D.M. La Granja (T)"
-        },
-        {
-          "away": "AE Penya Esplugues Salvat Logística \"A\"",
-          "date": "2027-01-09T17:00:00",
-          "home": "Futsal Cartonajes Pans Mataró",
-          "venue": "P.M. Teresa Mª Roca (POL)"
         },
         {
           "away": "C.D. Parque Col. Santa Ana",
@@ -15038,10 +15024,34 @@
           "venue": "La Llana (T)"
         },
         {
+          "away": "Somriu Futbol Sala Ripollet",
+          "date": "2027-01-09T18:30:00",
+          "home": "AECS L Hospitalet",
+          "venue": "P.M. Sán Feliú (POL)"
+        },
+        {
+          "away": "SolarMon-Les Glories 2014 CD La Concordia",
+          "date": "2027-01-09T19:30:00",
+          "home": "Club Deportivo Nou Turia FSF \"A\"",
+          "venue": "Pabellon Mpal. Alfafar SUMA (POL)"
+        },
+        {
           "away": "La Villa Móstoles",
           "date": "2027-01-09T20:00:00",
           "home": "CFS Autoescola Urgell Linyola",
           "venue": "Pabellón Municipal del Linyola (PIS)"
+        },
+        {
+          "away": "AE Penya Esplugues Salvat Logística \"A\"",
+          "date": "2027-01-10T12:15:00",
+          "home": "Futsal Cartonajes Pans Mataró",
+          "venue": "P.M. Teresa Mª Roca (POL)"
+        },
+        {
+          "away": "Feme Castellón C.F.S.",
+          "date": "2027-01-10T12:15:00",
+          "home": "Entrerrios Automatización",
+          "venue": "C.D.M. La Granja (T)"
         },
         {
           "away": "F.S. Sabadell",
@@ -15051,11 +15061,6 @@
         }
       ],
       "16": [
-        {
-          "away": "AECS L Hospitalet",
-          "date": "2027-01-16",
-          "home": "Club Deportivo Nou Turia FSF \"A\""
-        },
         {
           "away": "SolarMon-Les Glories 2014 CD La Concordia",
           "date": "2027-01-16",
@@ -15088,6 +15093,12 @@
           "away": "Somriu Futbol Sala Ripollet",
           "date": "2027-01-16",
           "home": "C.D. Parque Col. Santa Ana"
+        },
+        {
+          "away": "AECS L Hospitalet",
+          "date": "2027-01-16T16:00:00",
+          "home": "Club Deportivo Nou Turia FSF \"A\"",
+          "venue": "Pabellon Mpal. Alfafar SUMA (POL)"
         },
         {
           "away": "Feme Castellón C.F.S.",
@@ -16440,12 +16451,6 @@
       ],
       "15": [
         {
-          "away": "UDAF Afanion \"A\"",
-          "date": "2027-01-09",
-          "home": "Almagro F.S.F.",
-          "venue": "P.M. Gemma Arenas Alcazar (POL)"
-        },
-        {
           "away": "CD Salesianos Puertollano",
           "date": "2027-01-09T13:30:00",
           "home": "Atletico Navalcarnero",
@@ -16474,6 +16479,12 @@
           "date": "2027-01-09T20:00:00",
           "home": "Majadahonda F.S.F./Afar 4",
           "venue": "P.M. La Granadilla (POL)"
+        },
+        {
+          "away": "UDAF Afanion \"A\"",
+          "date": "2027-01-10T12:00:00",
+          "home": "Almagro F.S.F.",
+          "venue": "P.M. Gemma Arenas Alcazar (POL)"
         },
         {
           "away": "C.F.S. Femenino San Fernando",
@@ -19072,18 +19083,18 @@
   },
   "_comment": "Cache persistente del calendario auto-generada por scrapers.calendar_cache. NO editar a mano. Las claves planas son actaUrls por partido; la seccion _calendars guarda las jornadas enteras tal y como las devolvio la PNFG. Cada run fusiona lo fresco con esta cache para que un rate-limit no borre datos que ya teniamos. Si una entrada deja de ser valida, borrala y la proxima ejecucion la volvera a resolver. Las claves llevan dentro el codigo de competicion, que cambia cada temporada, asi que las entradas de temporadas pasadas quedan inertes (no se podan solas).",
   "_fetched": {
-    "33836159|33892849": "2026-12-30T22:28:53+00:00",
-    "33836159|33892850": "2026-12-30T22:28:59+00:00",
+    "33836159|33892849": "2027-01-01T22:35:45+00:00",
+    "33836159|33892850": "2027-01-01T22:35:57+00:00",
     "33836163|33836164": "2027-01-01T13:09:36+00:00",
     "33836163|33836165": "2027-01-01T13:09:48+00:00",
     "33836163|33836166": "2027-01-01T13:09:59+00:00",
     "33836163|33836167": "2027-01-01T13:10:10+00:00",
     "33836163|33836168": "2027-01-01T13:25:32+00:00",
     "33836163|33836169": "2027-01-01T13:10:21+00:00",
-    "33836179|33836180": "2026-12-31T06:52:31+00:00",
-    "33836181|33836182": "2026-12-31T06:52:42+00:00",
-    "33836181|33836183": "2026-12-30T22:13:31+00:00",
-    "33836181|33836184": "2026-12-30T22:13:42+00:00",
+    "33836179|33836180": "2027-01-01T22:20:01+00:00",
+    "33836181|33836182": "2027-01-01T22:20:12+00:00",
+    "33836181|33836183": "2027-01-01T22:35:23+00:00",
+    "33836181|33836184": "2027-01-01T22:35:34+00:00",
     "33918407|33918408": "2027-01-01T12:54:18+00:00"
   }
 }
