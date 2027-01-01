@@ -3252,12 +3252,6 @@
           "venue": "Pab. La Rosaleda (POL)"
         },
         {
-          "away": "Deporcyl - Guardo FS",
-          "date": "2027-01-09",
-          "home": "Sibuscascoche Ribeira Fútbol Sala",
-          "venue": "Pabellón Municipal de Lugo (POL)"
-        },
-        {
           "away": "F.S. Salamanca Energía Duero",
           "date": "2027-01-09T16:30:00",
           "home": "Stellae Leis Pontevedra F.S.",
@@ -3268,6 +3262,12 @@
           "date": "2027-01-09T18:00:00",
           "home": "C.D. Composala",
           "venue": "Pabellón Santa Isabel (POL)"
+        },
+        {
+          "away": "Deporcyl - Guardo FS",
+          "date": "2027-01-09T18:00:00",
+          "home": "Sibuscascoche Ribeira Fútbol Sala",
+          "venue": "Pabellón Municipal de Lugo (POL)"
         },
         {
           "away": "Caja Rural River Sala Zamora",
@@ -4720,11 +4720,6 @@
       ],
       "15": [
         {
-          "away": "A.D. San Juan",
-          "date": "2027-01-09",
-          "home": "EMD. Cadrete Forjas Casado"
-        },
-        {
           "away": "Acontebro Tauste FS",
           "date": "2027-01-09",
           "home": "Entrerrios Automatización",
@@ -4765,6 +4760,12 @@
           "date": "2027-01-10T12:00:00",
           "home": "CDF Zierbena",
           "venue": "P.M. de Ziérbena (PIS)"
+        },
+        {
+          "away": "A.D. San Juan",
+          "date": "2027-01-10T12:30:00",
+          "home": "EMD. Cadrete Forjas Casado",
+          "venue": "Pabellón Municipal de Cadrete (PIS)"
         }
       ],
       "16": [
@@ -6203,12 +6204,6 @@
           "home": "F.S. Ripollet \"A\""
         },
         {
-          "away": "Col. Santo Ángel/Ccr-Baixsud de Castelldefels A",
-          "date": "2027-01-09",
-          "home": "F.S. Picassent",
-          "venue": "Pabellon Mpal. de Picassent (POL)"
-        },
-        {
           "away": "Les Corts EF \"A\"",
           "date": "2027-01-09",
           "home": "C. Natacio Sabadell",
@@ -6237,6 +6232,12 @@
           "date": "2027-01-09T13:00:00",
           "home": "C.F.S. Futsal IBI - Juypal Hogar",
           "venue": "Pabellon Rubén Plaza (POL)"
+        },
+        {
+          "away": "Col. Santo Ángel/Ccr-Baixsud de Castelldefels A",
+          "date": "2027-01-09T18:00:00",
+          "home": "F.S. Picassent",
+          "venue": "Pabellon Mpal. de Picassent (POL)"
         },
         {
           "away": "Covisa Manresa",
@@ -7676,12 +7677,6 @@
           "venue": "P.M. de Rena (POL)"
         },
         {
-          "away": "Soliss A.D. Bargas",
-          "date": "2027-01-09",
-          "home": "Unión Tres Cantos FS",
-          "venue": "Pab. Mun. de la Luz (POL)"
-        },
-        {
           "away": "E.F.S. Ciudad de Torrejón -Redpiso Torrejón",
           "date": "2027-01-09T16:00:00",
           "home": "Colegio El Valle C.D.",
@@ -7710,6 +7705,12 @@
           "date": "2027-01-09T19:00:00",
           "home": "Club Unión Deportiva Loeches",
           "venue": "Pabellón Deportivo Municipal José Rodríguez (PIS)"
+        },
+        {
+          "away": "Soliss A.D. Bargas",
+          "date": "2027-01-09T19:00:00",
+          "home": "Unión Tres Cantos FS",
+          "venue": "Pab. Mun. de la Luz (POL)"
         },
         {
           "away": "El Alamo F.S.",
@@ -10642,16 +10643,16 @@
           "venue": "Pabellón Miguel Angel Cano Mellado (POL)"
         },
         {
-          "away": "Jimbee Cartagena Futbol Sala",
-          "date": "2027-01-09T18:00:00",
-          "home": "Crevillent Futsal Starts \"A\"",
-          "venue": "Pabellón ABRETS de Crevillente (PIS)"
-        },
-        {
           "away": "Sima Granada FS",
           "date": "2027-01-09T18:00:00",
           "home": "C.D. Bujalance F.S. Beconet",
           "venue": "P. José Pérez Pozuelo (T)"
+        },
+        {
+          "away": "Jimbee Cartagena Futbol Sala",
+          "date": "2027-01-09T18:45:00",
+          "home": "Crevillent Futsal Starts \"A\"",
+          "venue": "Pabellón ABRETS de Crevillente (PIS)"
         },
         {
           "away": "GH Distribución Moral FS",
@@ -19073,16 +19074,16 @@
   "_fetched": {
     "33836159|33892849": "2026-12-30T22:28:53+00:00",
     "33836159|33892850": "2026-12-30T22:28:59+00:00",
-    "33836163|33836164": "2026-12-30T22:29:33+00:00",
-    "33836163|33836165": "2026-12-30T22:44:44+00:00",
-    "33836163|33836166": "2026-12-30T22:44:55+00:00",
-    "33836163|33836167": "2026-12-30T22:45:06+00:00",
-    "33836163|33836168": "2026-12-31T06:37:12+00:00",
-    "33836163|33836169": "2026-12-31T06:37:01+00:00",
+    "33836163|33836164": "2027-01-01T13:09:36+00:00",
+    "33836163|33836165": "2027-01-01T13:09:48+00:00",
+    "33836163|33836166": "2027-01-01T13:09:59+00:00",
+    "33836163|33836167": "2027-01-01T13:10:10+00:00",
+    "33836163|33836168": "2027-01-01T13:25:32+00:00",
+    "33836163|33836169": "2027-01-01T13:10:21+00:00",
     "33836179|33836180": "2026-12-31T06:52:31+00:00",
     "33836181|33836182": "2026-12-31T06:52:42+00:00",
     "33836181|33836183": "2026-12-30T22:13:31+00:00",
     "33836181|33836184": "2026-12-30T22:13:42+00:00",
-    "33918407|33918408": "2026-12-30T22:29:10+00:00"
+    "33918407|33918408": "2027-01-01T12:54:18+00:00"
   }
 }
